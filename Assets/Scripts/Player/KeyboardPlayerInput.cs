@@ -3,18 +3,23 @@ using UnityEngine.Events;
 using UnityEngine.InputSystem;
 
 /// <summary>
-/// Controls for one character, from its Arduino controller and/or the keyboard.
+/// Controls for one character, from its own Arduino controller and/or the keyboard.
 /// Both just call Press / Release on the PlayerMover, so movement behaves the same either way.
 ///
-/// ARDUINO SETUP (Ardity)
-/// Put a SerialController (from Ardity) in the scene for this player's COM port and set its
-/// "Message Listener" to THIS character's GameObject. Ardity then calls OnMessageArrived(text)
-/// here for every line the Arduino prints with Serial.println(...).
+/// FOUR CONTROLLERS (one Arduino per player, all on the USB hub)
+/// Windows gives every Arduino its own COM port (COM3, COM4, ...). Each player GameObject gets:
+///   - its own Ardity SerialController, with Port Name = that player's COM port and
+///     Message Listener = this same player GameObject,
+///   - this script.
+/// Ardity then calls OnMessageArrived(text) on THIS player only, for every line its Arduino prints.
+/// So four controllers simply means four SerialControllers, one per player; no extra code.
+/// Tick "Log Available Ports" to print the COM ports Windows currently sees, then unplug/replug
+/// one controller to see which port is which.
 ///
-/// The Arduino may either:
-///   - print the direction ("Up") once when pressed and a release line ("UpRelease") when let go, or
-///   - keep printing the direction while the button is held (e.g. every 100 ms).
-/// "Release After" handles the second style and also stops the character if a release line is lost.
+/// MESSAGES (must match the Arduino sketch)
+///   "Up" / "Down" / "Left" / "Right"  - button pressed
+///   "UpRelease" etc.                  - button let go (only if the sketch sends them)
+///   "0" / "1"                         - tilt switch state (only the Wizard's controller uses this)
 /// </summary>
 [RequireComponent(typeof(PlayerMover))]
 public class KeyboardPlayerInput : MonoBehaviour
@@ -26,6 +31,8 @@ public class KeyboardPlayerInput : MonoBehaviour
     public Key south = Key.S;
     public Key west = Key.A;
     public Key action = Key.Space;
+    [Tooltip("Keyboard stand-in for the Wizard's tilt switch.")]
+    public Key tilt = Key.LeftShift;
 
     [Header("Arduino messages (must match the text the Arduino prints)")]
     public string northMessage = "Up";
@@ -33,43 +40,57 @@ public class KeyboardPlayerInput : MonoBehaviour
     public string southMessage = "Down";
     public string westMessage = "Left";
     public string actionMessage = "Action";
-    [Tooltip("Added to a direction to mean 'button let go', e.g. \"Up\" + \"Release\" = \"UpRelease\". Leave empty if the Arduino doesn't send releases.")]
+    [Tooltip("ON if the sketch prints a release line (e.g. \"UpRelease\") when a button is let go: holding a button keeps walking.\n" +
+             "OFF if it only prints on press: every press is exactly one step.")]
+    public bool arduinoSendsReleases = false;
+    [Tooltip("Added to a direction to mean 'let go', e.g. \"Up\" + \"Release\" = \"UpRelease\".")]
     public string releaseSuffix = "Release";
-    [Tooltip("Seconds without hearing a direction again before it counts as released. " +
-             "Needed if the Arduino doesn't send releases. 0 = only release on a release message.")]
-    [Min(0f)] public float releaseAfter = 0.25f;
+
+    [Header("Tilt switch (Wizard only)")]
+    [Tooltip("Only the Wizard's controller has a tilt switch. Other players ignore \"0\"/\"1\" lines.")]
+    public bool useTilt = false;
+    [Tooltip("The tilt value that means 'tilted'. Tilting toggles the fairy (fires On Tilt).")]
+    public string tiltedValue = "0";
+    [Tooltip("The tilt value that means 'upright'.")]
+    public string untiltedValue = "1";
+
+    [Header("Events (hook abilities up here later)")]
+    [Tooltip("Action button pressed (e.g. Paladin push, Ranger arrow).")]
+    public UnityEvent onAction = new UnityEvent();
+    [Tooltip("Controller tilted (Wizard: send out / call back the fairy).")]
+    public UnityEvent onTilt = new UnityEvent();
+
+    [Header("Debugging")]
     [Tooltip("Print every Arduino message to the Console.")]
     public bool logMessages = false;
-
-    [Header("Action button")]
-    [Tooltip("What the action button does. Hook up abilities here later (e.g. Paladin push).")]
-    public UnityEvent onAction = new UnityEvent();
-
-    [Header("Arduino status (shown for debugging)")]
+    [Tooltip("Print the COM ports Windows can see when Play starts.")]
+    public bool logAvailablePorts = false;
     public bool arduinoConnected;
     public string lastMessage = "";
 
-    private PlayerMover mover;
+    [Header("Wizard only")]
+    [Tooltip("The Wizard's WizardFairy. While the fairy is out, direction buttons become fairy commands instead of moving.")]
+    public WizardFairy fairyCommands;
 
-    // When each direction was last heard from the Arduino (index matches Directions below).
-    private readonly float[] lastHeard = new float[4];
+    private PlayerMover mover;
     private readonly bool[] arduinoHeld = new bool[4];
     private static readonly Vector2Int[] Directions = { Vector2Int.up, Vector2Int.right, Vector2Int.down, Vector2Int.left };
+    private string lastTilt = "";
 
     private void Awake()
     {
         mover = GetComponent<PlayerMover>();
     }
 
+    private void Start()
+    {
+        if (logAvailablePorts)
+            Debug.Log($"[{name}] COM ports: {string.Join(", ", System.IO.Ports.SerialPort.GetPortNames())}", this);
+    }
+
     private void Update()
     {
         if (useKeyboard) ReadKeyboard();
-
-        // Auto-release Arduino directions that have gone quiet.
-        if (releaseAfter > 0f)
-            for (int i = 0; i < 4; i++)
-                if (arduinoHeld[i] && Time.time - lastHeard[i] > releaseAfter)
-                    ReleaseArduino(i);
     }
 
     // ---------------------------------------------------------------- keyboard
@@ -84,17 +105,18 @@ public class KeyboardPlayerInput : MonoBehaviour
         CheckKey(keyboard[south], Vector2Int.down);
         CheckKey(keyboard[west], Vector2Int.left);
         if (keyboard[action].wasPressedThisFrame) onAction.Invoke();
+        if (useTilt && keyboard[tilt].wasPressedThisFrame) onTilt.Invoke();
     }
 
     private void CheckKey(UnityEngine.InputSystem.Controls.KeyControl key, Vector2Int direction)
     {
-        if (key.wasPressedThisFrame) mover.Press(direction);
+        if (key.wasPressedThisFrame) PressDirection(direction);
         if (key.wasReleasedThisFrame) mover.Release(direction);
     }
 
     // ---------------------------------------------------------------- Arduino (called by Ardity's SerialController)
 
-    // Ardity calls this for each line the Arduino prints.
+    // Ardity calls this for each line this player's Arduino prints.
     private void OnMessageArrived(string message)
     {
         if (string.IsNullOrEmpty(message)) return;
@@ -102,23 +124,48 @@ public class KeyboardPlayerInput : MonoBehaviour
         lastMessage = message;
         if (logMessages) Debug.Log($"[{name}] Arduino: {message}", this);
 
+        if (message == tiltedValue || message == untiltedValue) { HandleTilt(message); return; }
         if (message == actionMessage) { onAction.Invoke(); return; }
 
         for (int i = 0; i < 4; i++)
         {
             string press = DirectionMessage(i);
+
             if (message == press)
             {
-                lastHeard[i] = Time.time;
-                if (!arduinoHeld[i]) { arduinoHeld[i] = true; mover.Press(Directions[i]); }
+                if (arduinoSendsReleases)
+                {
+                    // Held until the release line arrives, so holding keeps walking.
+                    arduinoHeld[i] = true;
+                    PressDirection(Directions[i]);
+                }
+                else
+                {
+                    // Press-only sketch: one message = one step. Press steps immediately,
+                    // and releasing right away stops it from walking on.
+                    PressDirection(Directions[i]);
+                    mover.Release(Directions[i]);
+                }
                 return;
             }
-            if (!string.IsNullOrEmpty(releaseSuffix) && message == press + releaseSuffix)
+
+            if (arduinoSendsReleases && message == press + releaseSuffix)
             {
                 ReleaseArduino(i);
                 return;
             }
         }
+    }
+
+    // The tilt switch reports its state ("0" or "1"). Only a CHANGE into the tilted state counts,
+    // so a sketch that repeats the same value every second doesn't keep toggling the fairy.
+    private void HandleTilt(string value)
+    {
+        if (!useTilt) return;
+        bool changed = value != lastTilt;
+        bool firstReading = lastTilt == "";
+        lastTilt = value;
+        if (changed && !firstReading && value == tiltedValue) onTilt.Invoke();
     }
 
     // Ardity calls this when the COM port connects (true) or disconnects / fails (false).
@@ -136,6 +183,13 @@ public class KeyboardPlayerInput : MonoBehaviour
         if (!arduinoHeld[i]) return;
         arduinoHeld[i] = false;
         mover.Release(Directions[i]);
+    }
+
+    // Every direction press goes through here: it moves the character, or commands the fairy while it is out.
+    private void PressDirection(Vector2Int direction)
+    {
+        if (fairyCommands != null && fairyCommands.IsFairyOut) fairyCommands.Command(direction);
+        else mover.Press(direction);
     }
 
     private string DirectionMessage(int i) => i switch

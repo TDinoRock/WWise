@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b08ceb78e3b2495b8d808a5860e66794, type: 3}
   m_Name: WallTile
   m_EditorClassIdentifier: Unity.2D.Tilemap.Extras::UnityEngine.Tilemaps.AutoTile
-  m_DefaultSprite: {fileID: -5356574185940491189, guid: ad807e558de4b6647b67c966437a9738, type: 3}
+  m_DefaultSprite: {fileID: 21300000, guid: 37e6839c318913146b1282ab487ed319, type: 3}
   m_DefaultGameObject: {fileID: 6342509945881883791, guid: 0a5a9c30d75fd1d4190bc0932859c734, type: 3}
   m_DefaultColliderType: 2
   m_MaskType: 0

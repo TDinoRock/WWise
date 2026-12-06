@@ -46,6 +46,9 @@ namespace GameAudio
         [Tooltip("Which bus family in Wwise to send through: \"Arena\" or \"Players\" (the prefix of the _Send aux busses).")]
         public string mixGroup = "Arena";
 
+        [Tooltip("End of the aux bus names in Wwise: {mixGroup}_{Output}{suffix}. Must match the Wwise project.")]
+        public string auxBusSuffix = "_Send";
+
         [Tooltip("One row per output. Turn on any combination.")]
         public Send[] sends =
         {
@@ -105,7 +108,7 @@ namespace GameAudio
 
                     // Wwise identifies objects by a 32-bit hash of their name, so the bus name
                     // string becomes the id Wwise expects.
-                    uint auxBusId = AkUnitySoundEngine.GetIDFromString($"{mixGroup}_{s.output}_Send");
+                    uint auxBusId = AkUnitySoundEngine.GetIDFromString($"{mixGroup}_{s.output}{auxBusSuffix}");
                     array.Add(auxBusId, s.level);
                 }
 

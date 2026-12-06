@@ -40,6 +40,8 @@ namespace GameAudio
             [Tooltip("Off = output not opened at all. Primary can't be turned off, only moved to another device.")]
             public bool enabled = true;
             [Range(0f, 1f)] public float volume = 1f;
+            [Tooltip("Speakers or Headphones panning for this output.")]
+            public AkPanningRule panningRule = AkPanningRule.AkPanningRule_Speakers;
 
             // Filled in at runtime. Shown in the Inspector so you can see what happened.
             public string deviceName = "";
@@ -70,6 +72,9 @@ namespace GameAudio
             new Output { route = OutputRoute.Quadernary, enabled = false },
         };
 
+        [Tooltip("Seconds between checks of whether each device is actually streaming.")]
+        [Min(0.05f)] public float statusCheckInterval = 0.5f;
+
         // Devices currently plugged in and active, refreshed by RefreshDevices().
         private readonly List<Device> devices = new List<Device>();
 
@@ -99,12 +104,12 @@ namespace GameAudio
         }
 
         // Windows opens a device a moment after AddOutput returns, so "live" can read false at first.
-        // Re-check twice a second and tell the UI when anything changes.
+        // Re-check every statusCheckInterval seconds and tell the UI when anything changes.
         private float nextStatusCheck;
         private void Update()
         {
             if (Time.unscaledTime < nextStatusCheck || !AkUnitySoundEngine.IsInitialized()) return;
-            nextStatusCheck = Time.unscaledTime + 0.5f;
+            nextStatusCheck = Time.unscaledTime + statusCheckInterval;
 
             bool changed = false;
             foreach (Output o in outputs)
@@ -164,7 +169,7 @@ namespace GameAudio
 
             // AkOutputSettings = "open this ShareSet on this device". An empty AkChannelConfig lets
             // Wwise use the device's own speaker layout (stereo, 5.1, ...).
-            var settings = new AkOutputSettings(o.ShareSet, device.id, new AkChannelConfig(), AkPanningRule.AkPanningRule_Speakers);
+            var settings = new AkOutputSettings(o.ShareSet, device.id, new AkChannelConfig(), o.panningRule);
             AKRESULT result;
 
             if (o.IsPrimary)

@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: 979f742329eb9524db3cdae8b1c5ae46
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5007465203087833557
+    second: SpeechBubble_0
+  - first:
+      213: -2918205943261008813
+    second: SpeechBubble_1
+  - first:
+      213: 8440040907545079927
+    second: SpeechBubble_2
+  - first:
+      213: -2612143549554505491
+    second: SpeechBubble_3
+  - first:
+      213: -4737125167164799731
+    second: SpeechBubble_4
+  - first:
+      213: -1338350946375850966
+    second: SpeechBubble_5
+  - first:
+      213: 621976984550476894
+    second: SpeechBubble_6
+  - first:
+      213: 3548916126211332740
+    second: SpeechBubble_7
+  - first:
+      213: -527735565408882851
+    second: SpeechBubble_8
+  - first:
+      213: 6706747611151379646
+    second: SpeechBubble_9
+  - first:
+      213: 4203436851100116524
+    second: SpeechBubble_10
+  - first:
+      213: 8428456496482944742
+    second: SpeechBubble_11
+  - first:
+      213: -1809394658852660954
+    second: SpeechBubble_12
+  - first:
+      213: -911658496292240815
+    second: SpeechBubble_13
+  - first:
+      213: -7428915249217409236
+    second: SpeechBubble_14
+  - first:
+      213: -1139428674964980496
+    second: SpeechBubble_15
+  - first:
+      213: -7599401476774231188
+    second: SpeechBubble_16
+  - first:
+      213: -970639298022375625
+    second: SpeechBubble_17
+  - first:
+      213: -2654086405850027227
+    second: SpeechBubble_18
+  - first:
+      213: 4662495499455176630
+    second: SpeechBubble_19
+  - first:
+      213: 8965037279138208007
+    second: SpeechBubble_20
+  - first:
+      213: 8762766107571600058
+    second: SpeechBubble_21
+  - first:
+      213: 6357995546004486222
+    second: SpeechBubble_22
+  - first:
+      213: -4372294558577285464
+    second: SpeechBubble_23
+  - first:
+      213: 6677884272581589590
+    second: SpeechBubble_24
+  - first:
+      213: -3613937717427286022
+    second: SpeechBubble_25
+  - first:
+      213: -761064828481977499
+    second: SpeechBubble_26
+  - first:
+      213: -6445707465754293689
+    second: SpeechBubble_27
+  - first:
+      213: 4324688820522800717
+    second: SpeechBubble_28
+  - first:
+      213: 6621043236098217558
+    second: SpeechBubble_29
+  - first:
+      213: 2526155329835625015
+    second: SpeechBubble_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 760, y: 609, z: 535, w: 680}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpeechBubble_0
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 2946
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9fd2f42171e7540800000000000000
+      internalID: 5007465203087833557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_1
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 2932
+        width: 64
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c6e7ae7237087d0800000000000000
+      internalID: -2918205943261008813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_2
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 76
+        width: 2846
+        height: 2860
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7707df7fc7c012570800000000000000
+      internalID: 8440040907545079927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_3
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 2925
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8c97a084dcfbbd0800000000000000
+      internalID: -2612143549554505491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_4
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 2925
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05449242c9524eb0800000000000000
+      internalID: -4737125167164799731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_5
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 2920
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24a578b7e83d6de0800000000000000
+      internalID: -1338350946375850966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_6
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 2917
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c8996a5c4b1a800800000000000000
+      internalID: 621976984550476894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_7
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 2919
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a5b70f968404130800000000000000
+      internalID: 3548916126211332740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_8
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 2922
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fa670ac4b1da8f0800000000000000
+      internalID: -527735565408882851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_9
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 2892
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebca0e02b67231d50800000000000000
+      internalID: 6706747611151379646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_10
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 2909
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26eb999b8b955a30800000000000000
+      internalID: 4203436851100116524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_11
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 2907
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e603b51784e7f470800000000000000
+      internalID: 8428456496482944742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_12
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 2910
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6291994f42db3e6e0800000000000000
+      internalID: -1809394658852660954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_13
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 2905
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152c8048d632953f0800000000000000
+      internalID: -911658496292240815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_14
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 2902
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2fe9efd0f037e890800000000000000
+      internalID: -7428915249217409236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_15
+      rect:
+        serializedVersion: 2
+        x: 1937
+        y: 2914
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc71d538afef20f0800000000000000
+      internalID: -1139428674964980496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_16
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 2907
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c630b47ce90898690800000000000000
+      internalID: -7599401476774231188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_17
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 583
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f775c73b89782f0800000000000000
+      internalID: -970639298022375625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_18
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 547
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52bad10d97aca2bd0800000000000000
+      internalID: -2654086405850027227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 508
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf12eb24f284b040800000000000000
+      internalID: 4662495499455176630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_20
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 522
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709da2518e53a6c70800000000000000
+      internalID: 8965037279138208007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_21
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 505
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba33a309599b9970800000000000000
+      internalID: 8762766107571600058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_22
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 508
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e48fc1353432c3850800000000000000
+      internalID: 6357995546004486222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_23
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 480
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6a0aea34d7253c0800000000000000
+      internalID: -4372294558577285464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_24
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 110
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ab46e6d5c9cac50800000000000000
+      internalID: 6677884272581589590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_25
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 116
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff4c502bc6b8ddc0800000000000000
+      internalID: -3613937717427286022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_26
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 113
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563c94f12972075f0800000000000000
+      internalID: -761064828481977499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_27
+      rect:
+        serializedVersion: 2
+        x: 2056
+        y: 110
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ac1a1f53f3c86a0800000000000000
+      internalID: -6445707465754293689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_28
+      rect:
+        serializedVersion: 2
+        x: 1981
+        y: 98
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d465d5fa191640c30800000000000000
+      internalID: 4324688820522800717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_29
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 91
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65613225ebba2eb50800000000000000
+      internalID: 6621043236098217558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeechBubble_30
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73aef4a63e4be0320800000000000000
+      internalID: 2526155329835625015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SpeechBubble_0: 5007465203087833557
+      SpeechBubble_1: -2918205943261008813
+      SpeechBubble_10: 4203436851100116524
+      SpeechBubble_11: 8428456496482944742
+      SpeechBubble_12: -1809394658852660954
+      SpeechBubble_13: -911658496292240815
+      SpeechBubble_14: -7428915249217409236
+      SpeechBubble_15: -1139428674964980496
+      SpeechBubble_16: -7599401476774231188
+      SpeechBubble_17: -970639298022375625
+      SpeechBubble_18: -2654086405850027227
+      SpeechBubble_19: 4662495499455176630
+      SpeechBubble_2: 8440040907545079927
+      SpeechBubble_20: 8965037279138208007
+      SpeechBubble_21: 8762766107571600058
+      SpeechBubble_22: 6357995546004486222
+      SpeechBubble_23: -4372294558577285464
+      SpeechBubble_24: 6677884272581589590
+      SpeechBubble_25: -3613937717427286022
+      SpeechBubble_26: -761064828481977499
+      SpeechBubble_27: -6445707465754293689
+      SpeechBubble_28: 4324688820522800717
+      SpeechBubble_29: 6621043236098217558
+      SpeechBubble_3: -2612143549554505491
+      SpeechBubble_30: 2526155329835625015
+      SpeechBubble_4: -4737125167164799731
+      SpeechBubble_5: -1338350946375850966
+      SpeechBubble_6: 621976984550476894
+      SpeechBubble_7: 3548916126211332740
+      SpeechBubble_8: -527735565408882851
+      SpeechBubble_9: 6706747611151379646
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

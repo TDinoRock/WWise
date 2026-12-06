@@ -31,6 +31,16 @@ namespace GameAudio
         [Tooltip("Optional button that re-reads the device list (e.g. after plugging in headphones).")]
         public Button refreshButton;
 
+        [Header("Labels")]
+        [Tooltip("Dropdown entry that turns a non-primary output off.")]
+        public string offLabel = "Off";
+        [Tooltip("Dropdown entry that uses the Windows default device.")]
+        public string systemDefaultLabel = "System Default";
+        [Tooltip("Status text when the output is open and streaming.")]
+        public string liveLabel = "Live";
+        [Tooltip("Status text when the output is on but Windows isn't streaming it.")]
+        public string notStreamingLabel = "Not streaming";
+
         // Dropdown entries for each row, in the same order as the dropdown's options.
         // Non-primary rows start with "Off"; every row then has "System Default" and the real devices.
         private readonly Dictionary<OutputRoute, List<(bool on, AudioOutputManager.Device device)>> choices =
@@ -85,9 +95,9 @@ namespace GameAudio
                 var list = new List<(bool, AudioOutputManager.Device)>();
                 var labels = new List<string>();
 
-                if (!output.IsPrimary) { list.Add((false, default)); labels.Add("Off"); }
+                if (!output.IsPrimary) { list.Add((false, default)); labels.Add(offLabel); }
                 list.Add((true, new AudioOutputManager.Device { name = "System Default", id = 0 }));
-                labels.Add("System Default");
+                labels.Add(systemDefaultLabel);
                 foreach (var d in Manager.Devices) { list.Add((true, d)); labels.Add(d.name); }
                 choices[r.output] = list;
 
@@ -117,9 +127,9 @@ namespace GameAudio
                         if (list[i].on == o.enabled && (!o.enabled || list[i].device.name == o.deviceName))
                             r.device.SetValueWithoutNotify(i); // "WithoutNotify" so this doesn't re-open the device
                 r.volume.SetValueWithoutNotify(o.volume);
-                if (!o.enabled) r.status.text = "Off";
-                else if (o.isLive) r.status.text = "Live";
-                else r.status.text = "Not streaming";
+                if (!o.enabled) r.status.text = offLabel;
+                else if (o.isLive) r.status.text = liveLabel;
+                else r.status.text = notStreamingLabel;
                 r.test.interactable = o.enabled;
             }
         }

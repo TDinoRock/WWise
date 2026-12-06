@@ -14,6 +14,9 @@ TagManager:
   - Boulder
   - Torch
   - Door
+  - FairyPickup
+  - Collectable
+  - Rogue
   layers:
   - Default
   - TransparentFX
@@ -32,7 +35,7 @@ TagManager:
   - GroundEnemies
   - FlyingEnemies
   - Projectiles
-  - 
+  - ColourMixed
   - 
   - 
   - 

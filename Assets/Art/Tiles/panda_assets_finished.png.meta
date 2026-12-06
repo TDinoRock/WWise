@@ -1,0 +1,4056 @@
+fileFormatVersion: 2
+guid: d38f4dfa4c41c7a46a8570f6ad9684fb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -425231214883440505
+    second: panda_assets_finished_0
+  - first:
+      213: -1108935541390579443
+    second: panda_assets_finished_1
+  - first:
+      213: -7545508793533561182
+    second: panda_assets_finished_2
+  - first:
+      213: 3445220685831052758
+    second: panda_assets_finished_3
+  - first:
+      213: 1010141901121088671
+    second: panda_assets_finished_4
+  - first:
+      213: -7043728236384307667
+    second: panda_assets_finished_5
+  - first:
+      213: -5502370775481630508
+    second: panda_assets_finished_6
+  - first:
+      213: 8688970802985637282
+    second: panda_assets_finished_7
+  - first:
+      213: -823937205195001790
+    second: panda_assets_finished_8
+  - first:
+      213: -8600155953786669210
+    second: panda_assets_finished_9
+  - first:
+      213: 1561565334537820320
+    second: panda_assets_finished_10
+  - first:
+      213: -3646295622057265291
+    second: panda_assets_finished_11
+  - first:
+      213: 7170884685119605327
+    second: panda_assets_finished_12
+  - first:
+      213: 2159177666280427171
+    second: panda_assets_finished_13
+  - first:
+      213: 6799333843839077548
+    second: panda_assets_finished_14
+  - first:
+      213: 3391119401074389365
+    second: panda_assets_finished_15
+  - first:
+      213: 8500329517802871205
+    second: panda_assets_finished_16
+  - first:
+      213: 4026736287498109901
+    second: panda_assets_finished_17
+  - first:
+      213: -197897142863188313
+    second: panda_assets_finished_18
+  - first:
+      213: -6527434168420786665
+    second: panda_assets_finished_19
+  - first:
+      213: 533320116158869353
+    second: panda_assets_finished_20
+  - first:
+      213: 5139062123745086563
+    second: panda_assets_finished_21
+  - first:
+      213: -5289265534598480696
+    second: panda_assets_finished_22
+  - first:
+      213: 5646699858950432731
+    second: panda_assets_finished_23
+  - first:
+      213: 3080741876436131234
+    second: panda_assets_finished_24
+  - first:
+      213: -8737730903165137333
+    second: panda_assets_finished_25
+  - first:
+      213: -49590545573485365
+    second: panda_assets_finished_26
+  - first:
+      213: -9112888045162217915
+    second: panda_assets_finished_27
+  - first:
+      213: -1834621983461282426
+    second: panda_assets_finished_28
+  - first:
+      213: -7729445493842904222
+    second: panda_assets_finished_29
+  - first:
+      213: -7148728437207216932
+    second: panda_assets_finished_30
+  - first:
+      213: -33058559379280632
+    second: panda_assets_finished_31
+  - first:
+      213: -3696802292908722437
+    second: panda_assets_finished_32
+  - first:
+      213: -9185481950636453445
+    second: panda_assets_finished_33
+  - first:
+      213: 2685566732642153449
+    second: panda_assets_finished_34
+  - first:
+      213: 2167566254416509396
+    second: panda_assets_finished_35
+  - first:
+      213: -1987871861996074256
+    second: panda_assets_finished_36
+  - first:
+      213: -1082653064670192389
+    second: panda_assets_finished_37
+  - first:
+      213: -2905968875349044704
+    second: panda_assets_finished_38
+  - first:
+      213: 8551033267647973941
+    second: panda_assets_finished_39
+  - first:
+      213: -3133425063206329891
+    second: panda_assets_finished_40
+  - first:
+      213: -3815728591326842837
+    second: panda_assets_finished_41
+  - first:
+      213: -4820985931386564899
+    second: panda_assets_finished_42
+  - first:
+      213: 234769193514404874
+    second: panda_assets_finished_43
+  - first:
+      213: -6649819708239469999
+    second: panda_assets_finished_44
+  - first:
+      213: -5413946365647598970
+    second: panda_assets_finished_45
+  - first:
+      213: 4124915603370550169
+    second: panda_assets_finished_46
+  - first:
+      213: -4542796499425172806
+    second: panda_assets_finished_47
+  - first:
+      213: 6426881570878758120
+    second: panda_assets_finished_48
+  - first:
+      213: 594000078627414421
+    second: panda_assets_finished_49
+  - first:
+      213: -6111185616817098351
+    second: panda_assets_finished_50
+  - first:
+      213: 1371230553013482252
+    second: panda_assets_finished_51
+  - first:
+      213: -5516076415429964588
+    second: panda_assets_finished_52
+  - first:
+      213: 6483676689853084436
+    second: panda_assets_finished_53
+  - first:
+      213: 1741115339936095610
+    second: panda_assets_finished_54
+  - first:
+      213: 7573417892795229757
+    second: panda_assets_finished_55
+  - first:
+      213: 2686966775743612999
+    second: panda_assets_finished_56
+  - first:
+      213: 7444544189620040263
+    second: panda_assets_finished_57
+  - first:
+      213: 8655894011026864994
+    second: panda_assets_finished_58
+  - first:
+      213: -9083072288069846288
+    second: panda_assets_finished_59
+  - first:
+      213: 7810637527547372725
+    second: panda_assets_finished_60
+  - first:
+      213: 8226779812203919759
+    second: panda_assets_finished_61
+  - first:
+      213: -1565746185052756544
+    second: panda_assets_finished_62
+  - first:
+      213: -1484572805195857042
+    second: panda_assets_finished_63
+  - first:
+      213: 5544306074787563320
+    second: panda_assets_finished_64
+  - first:
+      213: -5438645979689323846
+    second: panda_assets_finished_65
+  - first:
+      213: 1205390689626163600
+    second: panda_assets_finished_66
+  - first:
+      213: -3214144299654914504
+    second: panda_assets_finished_67
+  - first:
+      213: 1125881332439892820
+    second: panda_assets_finished_68
+  - first:
+      213: -483479768270492049
+    second: panda_assets_finished_69
+  - first:
+      213: 8546266906673547801
+    second: panda_assets_finished_70
+  - first:
+      213: 7095130781494577752
+    second: panda_assets_finished_71
+  - first:
+      213: -2196920738085417025
+    second: panda_assets_finished_72
+  - first:
+      213: 9100499624767679326
+    second: panda_assets_finished_73
+  - first:
+      213: -549978621737292102
+    second: panda_assets_finished_74
+  - first:
+      213: -3991443833530875436
+    second: panda_assets_finished_75
+  - first:
+      213: -222457460373990081
+    second: panda_assets_finished_76
+  - first:
+      213: -1249472727825049168
+    second: panda_assets_finished_77
+  - first:
+      213: -5939957483533343209
+    second: panda_assets_finished_78
+  - first:
+      213: -8247683679413044545
+    second: panda_assets_finished_79
+  - first:
+      213: -4416539204240856587
+    second: panda_assets_finished_80
+  - first:
+      213: -8375467229023431006
+    second: panda_assets_finished_81
+  - first:
+      213: -6324918284135820516
+    second: panda_assets_finished_82
+  - first:
+      213: 2298052341363631276
+    second: panda_assets_finished_83
+  - first:
+      213: 5854048381953342276
+    second: panda_assets_finished_84
+  - first:
+      213: 3514247625675339834
+    second: panda_assets_finished_85
+  - first:
+      213: -6030196309875415970
+    second: panda_assets_finished_86
+  - first:
+      213: 5852467599560964082
+    second: panda_assets_finished_87
+  - first:
+      213: 1619886755203170368
+    second: panda_assets_finished_88
+  - first:
+      213: -6515116527795557909
+    second: panda_assets_finished_89
+  - first:
+      213: 5863301505381035954
+    second: panda_assets_finished_90
+  - first:
+      213: 6555952494798979099
+    second: panda_assets_finished_91
+  - first:
+      213: 6145770581618957072
+    second: panda_assets_finished_92
+  - first:
+      213: 1547804086841113964
+    second: panda_assets_finished_93
+  - first:
+      213: 4969654254427467266
+    second: panda_assets_finished_94
+  - first:
+      213: -287277202912186879
+    second: panda_assets_finished_95
+  - first:
+      213: -1296521868253140232
+    second: panda_assets_finished_96
+  - first:
+      213: -5126636150772603565
+    second: panda_assets_finished_97
+  - first:
+      213: -1141648875662623229
+    second: panda_assets_finished_98
+  - first:
+      213: 1373285433203768772
+    second: panda_assets_finished_99
+  - first:
+      213: -8498835285840161949
+    second: panda_assets_finished_100
+  - first:
+      213: -5515160076889732414
+    second: panda_assets_finished_101
+  - first:
+      213: -3681437222728367090
+    second: panda_assets_finished_102
+  - first:
+      213: 4088123977979000619
+    second: panda_assets_finished_103
+  - first:
+      213: -1869471838542662098
+    second: panda_assets_finished_104
+  - first:
+      213: 1932529046932321982
+    second: panda_assets_finished_105
+  - first:
+      213: 5806072861863720853
+    second: panda_assets_finished_106
+  - first:
+      213: 528883434810337360
+    second: panda_assets_finished_107
+  - first:
+      213: -1989448159552141162
+    second: panda_assets_finished_108
+  - first:
+      213: -7748197877673668806
+    second: panda_assets_finished_109
+  - first:
+      213: 2806020319826454632
+    second: panda_assets_finished_110
+  - first:
+      213: 3696268029237375466
+    second: panda_assets_finished_111
+  - first:
+      213: 8981586608602102256
+    second: panda_assets_finished_112
+  - first:
+      213: -7007979056838844710
+    second: panda_assets_finished_113
+  - first:
+      213: -4767665894954839123
+    second: panda_assets_finished_114
+  - first:
+      213: -7954147951911991058
+    second: panda_assets_finished_115
+  - first:
+      213: 5091115891351571108
+    second: panda_assets_finished_116
+  - first:
+      213: -8761670273791797559
+    second: panda_assets_finished_117
+  - first:
+      213: -4829317111488115103
+    second: panda_assets_finished_118
+  - first:
+      213: 9126906921628549414
+    second: panda_assets_finished_119
+  - first:
+      213: -2495233034933606326
+    second: panda_assets_finished_120
+  - first:
+      213: -7025985054065259549
+    second: panda_assets_finished_121
+  - first:
+      213: 496731470008324428
+    second: panda_assets_finished_122
+  - first:
+      213: -6290185959062659455
+    second: panda_assets_finished_123
+  - first:
+      213: -1698530870884327238
+    second: panda_assets_finished_124
+  - first:
+      213: -1908756220926799913
+    second: panda_assets_finished_125
+  - first:
+      213: -6199712207998922100
+    second: panda_assets_finished_126
+  - first:
+      213: -4042092407676877477
+    second: panda_assets_finished_127
+  - first:
+      213: 2360803788013874983
+    second: panda_assets_finished_128
+  - first:
+      213: 2240553949646917668
+    second: panda_assets_finished_129
+  - first:
+      213: 8521516841354807317
+    second: panda_assets_finished_130
+  - first:
+      213: -7085822959003443754
+    second: panda_assets_finished_131
+  - first:
+      213: -2000996805390890034
+    second: panda_assets_finished_132
+  - first:
+      213: -151921712949341562
+    second: panda_assets_finished_133
+  - first:
+      213: -7281382569325462902
+    second: panda_assets_finished_134
+  - first:
+      213: 1939485816788035440
+    second: panda_assets_finished_135
+  - first:
+      213: 3519871253140757942
+    second: panda_assets_finished_136
+  - first:
+      213: 3803055862069491302
+    second: panda_assets_finished_137
+  - first:
+      213: 642472000890371303
+    second: panda_assets_finished_138
+  - first:
+      213: 5090369486630109801
+    second: panda_assets_finished_139
+  - first:
+      213: 3111815008593964027
+    second: panda_assets_finished_140
+  - first:
+      213: 1225304560632637524
+    second: panda_assets_finished_141
+  - first:
+      213: 2895093369998971039
+    second: panda_assets_finished_142
+  - first:
+      213: 3298245446588250537
+    second: panda_assets_finished_143
+  - first:
+      213: 814807841980657139
+    second: panda_assets_finished_144
+  - first:
+      213: -759110713847357548
+    second: panda_assets_finished_145
+  - first:
+      213: -8111814174183333271
+    second: panda_assets_finished_146
+  - first:
+      213: 2306503006363551725
+    second: panda_assets_finished_147
+  - first:
+      213: -4599142232167056546
+    second: panda_assets_finished_148
+  - first:
+      213: 2944683263867471146
+    second: panda_assets_finished_149
+  - first:
+      213: 6674227718038897986
+    second: panda_assets_finished_150
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: panda_assets_finished_0
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1113
+        width: 17
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788f6798676491af0800000000000000
+      internalID: -425231214883440505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_1
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1137
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09eb9020054c90f0800000000000000
+      internalID: -1108935541390579443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1116
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a688d7eab7f84790800000000000000
+      internalID: -7545508793533561182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_3
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1120
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd99cfc5f1efcf20800000000000000
+      internalID: 3445220685831052758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_4
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1119
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c6f0505beb40e00800000000000000
+      internalID: 1010141901121088671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_5
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 1114
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26bceffc76af3e90800000000000000
+      internalID: -7043728236384307667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_6
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1116
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d04de8bee6a3a3b0800000000000000
+      internalID: -5502370775481630508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_7
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 1116
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a513bfb8ec659870800000000000000
+      internalID: 8688970802985637282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_8
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1117
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240bf1f2a79c094f0800000000000000
+      internalID: -823937205195001790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_9
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 1121
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667b591c9bb16a880800000000000000
+      internalID: -8600155953786669210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_10
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1124
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8d0b2f56bcba510800000000000000
+      internalID: 1561565334537820320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_11
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 1125
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577f63d5371c56dc0800000000000000
+      internalID: -3646295622057265291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_12
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 1126
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ac7ddc0a9148360800000000000000
+      internalID: 7170884685119605327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_13
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 1123
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae0a9dc5a0f6fd10800000000000000
+      internalID: 2159177666280427171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_14
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 92
+        width: 421
+        height: 1108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cacc1574b161c5e50800000000000000
+      internalID: 6799333843839077548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_15
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 1116
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57179fbd02daf0f20800000000000000
+      internalID: 3391119401074389365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_16
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 1117
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a95866e8ac37f570800000000000000
+      internalID: 8500329517802871205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_17
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 984
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc30084a157d1e730800000000000000
+      internalID: 4026736287498109901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_18
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 94
+        width: 287
+        height: 973
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae2399d89de04df0800000000000000
+      internalID: -197897142863188313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_19
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 986
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e18882535e965a0800000000000000
+      internalID: -6527434168420786665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_20
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1005
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f283be1dbb66700800000000000000
+      internalID: 533320116158869353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_21
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 987
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c8d7c06cd915740800000000000000
+      internalID: 5139062123745086563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_22
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 983
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc7a8f1501c896b0800000000000000
+      internalID: -5289265534598480696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_23
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 991
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd72dfdaa9b1d5e40800000000000000
+      internalID: 5646699858950432731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_24
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 369
+        width: 287
+        height: 695
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad55a50a6ef0ca20800000000000000
+      internalID: 3080741876436131234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_25
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 1006
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e83edb9085db680800000000000000
+      internalID: -8737730903165137333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_26
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 972
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4efda59a1df4ff0800000000000000
+      internalID: -49590545573485365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_27
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 980
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54eb336ea94888180800000000000000
+      internalID: -9112888045162217915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_28
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 989
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68deaaab60d1a86e0800000000000000
+      internalID: -1834621983461282426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_29
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 972
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26bffb4964e7bb490800000000000000
+      internalID: -7729445493842904222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_30
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 980
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcc788ac5d9acc90800000000000000
+      internalID: -7148728437207216932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_31
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 982
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d69675a6d8a8ff0800000000000000
+      internalID: -33058559379280632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_32
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 984
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6735ea6e152bcc0800000000000000
+      internalID: -3696802292908722437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_33
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 988
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb15d8925dc968080800000000000000
+      internalID: -9185481950636453445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_34
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 969
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3fdbfe6bc054520800000000000000
+      internalID: 2685566732642153449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_35
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 963
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9be9d260eb41e10800000000000000
+      internalID: 2167566254416509396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_36
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 981
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0facabed219a964e0800000000000000
+      internalID: -1987871861996074256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_37
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 968
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc585916c4a9f0f0800000000000000
+      internalID: -1082653064670192389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_38
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 965
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0229a7054bceba7d0800000000000000
+      internalID: -2905968875349044704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_39
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 970
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a84bc937f5ba670800000000000000
+      internalID: 8551033267647973941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_40
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 963
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1e741b186d384d0800000000000000
+      internalID: -3133425063206329891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_41
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 869
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2079a2101fcb0bc0800000000000000
+      internalID: -3815728591326842837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_42
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 877
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde4c8c86da681db0800000000000000
+      internalID: -4820985931386564899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_43
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 855
+        width: 41
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c81af6651124300800000000000000
+      internalID: 234769193514404874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_44
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 860
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152aef5253817b3a0800000000000000
+      internalID: -6649819708239469999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_45
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 854
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ace8af67ccdd4b0800000000000000
+      internalID: -5413946365647598970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_46
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 844
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9932e53f2e4ae3930800000000000000
+      internalID: 4124915603370550169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_47
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 842
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2efdc07aeb4f0c0800000000000000
+      internalID: -4542796499425172806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_48
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 832
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec9bb5dcbed03950800000000000000
+      internalID: 6426881570878758120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_49
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 863
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5912423acef4e3800800000000000000
+      internalID: 594000078627414421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_50
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 845
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191f3295f05b03ba0800000000000000
+      internalID: -6111185616817098351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_51
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 831
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03f7814ce6970310800000000000000
+      internalID: 1371230553013482252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_52
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 843
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc0360c9b5f273b0800000000000000
+      internalID: -5516076415429964588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_53
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 842
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4137c21f895aaf950800000000000000
+      internalID: 6483676689853084436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_54
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 841
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ddfd54d2fa92810800000000000000
+      internalID: 1741115339936095610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_55
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 841
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36a5a3a27f2a1960800000000000000
+      internalID: 7573417892795229757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_56
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 824
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748897fdb060a4520800000000000000
+      internalID: 2686966775743612999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_57
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 842
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74230016f75505760800000000000000
+      internalID: 7444544189620040263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_58
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 842
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26bffacfdb9ef1870800000000000000
+      internalID: 8655894011026864994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_59
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 837
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0faf660d0e172f180800000000000000
+      internalID: -9083072288069846288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_60
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 836
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4ebc2e275f46c60800000000000000
+      internalID: 7810637527547372725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_61
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 834
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89f4cfd6a46b2270800000000000000
+      internalID: 8226779812203919759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_62
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 822
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5e18fe32a554ae0800000000000000
+      internalID: -1565746185052756544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_63
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 813
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63881736ecb56be0800000000000000
+      internalID: -1484572805195857042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_64
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 813
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837c0c1000551fc40800000000000000
+      internalID: 5544306074787563320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_65
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 711
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2f281fb4c0684b0800000000000000
+      internalID: -5438645979689323846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_66
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 719
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0990bbe12786ab010800000000000000
+      internalID: 1205390689626163600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_67
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 706
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ed83ae9c01563d0800000000000000
+      internalID: -3214144299654914504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_68
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 723
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453c25f4b1fef9f00800000000000000
+      internalID: 1125881332439892820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_69
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 731
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e262c56b55a49f0800000000000000
+      internalID: -483479768270492049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_70
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 733
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a04f7b8707a9670800000000000000
+      internalID: 8546266906673547801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_71
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 721
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a8ce9aad7f67260800000000000000
+      internalID: 7095130781494577752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_72
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 713
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfcabe7a38f281e0800000000000000
+      internalID: -2196920738085417025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_73
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 711
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b6ad431387b4e70800000000000000
+      internalID: 9100499624767679326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_74
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 701
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe2a418b551e58f0800000000000000
+      internalID: -549978621737292102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_75
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 705
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d108712bfa8b98c0800000000000000
+      internalID: -3991443833530875436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_76
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 703
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35d5c05e1ca9ecf0800000000000000
+      internalID: -222457460373990081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_77
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 698
+        width: 10
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9137d8c2bf8aee0800000000000000
+      internalID: -1249472727825049168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_78
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 723
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7166215d328019da0800000000000000
+      internalID: -5939957483533343209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_79
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 708
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba7cc444675a8d80800000000000000
+      internalID: -8247683679413044545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_80
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 710
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f923aa5efc45b2c0800000000000000
+      internalID: -4416539204240856587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_81
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 700
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6122a2eec54cb80800000000000000
+      internalID: -8375467229023431006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_82
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 701
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1316b8d4506938a0800000000000000
+      internalID: -6324918284135820516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_83
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 708
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4eb3acd6254ef10800000000000000
+      internalID: 2298052341363631276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_84
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 682
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b7740ccf1cd3150800000000000000
+      internalID: 5854048381953342276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_85
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 681
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a387325a89d15c030800000000000000
+      internalID: 3514247625675339834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_86
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 683
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e542100d760705ca0800000000000000
+      internalID: -6030196309875415970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_87
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 681
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7705b2644283150800000000000000
+      internalID: 5852467599560964082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_88
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 560
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040ce3cdb6efa7610800000000000000
+      internalID: 1619886755203170368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_89
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 561
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9287a5908a595a0800000000000000
+      internalID: -6515116527795557909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_90
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 571
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfef3f67a1ae5150800000000000000
+      internalID: 5863301505381035954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_91
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 577
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1044d02f0c6bfa50800000000000000
+      internalID: 6555952494798979099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_92
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 565
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b917448c92a4550800000000000000
+      internalID: 6145770581618957072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_93
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 568
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6dff0acd97ea7510800000000000000
+      internalID: 1547804086841113964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_94
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 566
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e68abc632c7f440800000000000000
+      internalID: 4969654254427467266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_95
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 565
+        width: 7
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ee950f7e2630cf0800000000000000
+      internalID: -287277202912186879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_96
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 565
+        width: 7
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8faee37ea34d10ee0800000000000000
+      internalID: -1296521868253140232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_97
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 553
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355e58c35978ad8b0800000000000000
+      internalID: -5126636150772603565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_98
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 559
+        width: 45
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30eb7e3756c0820f0800000000000000
+      internalID: -1141648875662623229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_99
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 565
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd345553d3ee0310800000000000000
+      internalID: 1373285433203768772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_100
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 562
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36311f616521e0a80800000000000000
+      internalID: -8498835285840161949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_101
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 558
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca429171273673b0800000000000000
+      internalID: -5515160076889732414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_102
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 545
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04006cd958e8ecc0800000000000000
+      internalID: -3681437222728367090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_103
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 549
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27f131291febb830800000000000000
+      internalID: 4088123977979000619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_104
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 556
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26711a844d4e06e0800000000000000
+      internalID: -1869471838542662098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_105
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 548
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb67680ede8b1da10800000000000000
+      internalID: 1932529046932321982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_106
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 462
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5973c678180539050800000000000000
+      internalID: 5806072861863720853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_107
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 459
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058657b8ea8f65700800000000000000
+      internalID: 528883434810337360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_108
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 465
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69807de707f0464e0800000000000000
+      internalID: -1989448159552141162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_109
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 467
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f43dbf41fd87490800000000000000
+      internalID: -7748197877673668806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_110
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 462
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868a8cb2d9cf0f620800000000000000
+      internalID: 2806020319826454632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_111
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 449
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1b35d5038cb4330800000000000000
+      internalID: 3696268029237375466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_112
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 417
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9322d1f6105ac70800000000000000
+      internalID: 8981586608602102256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_113
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 424
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade5ebb7d28aebe90800000000000000
+      internalID: -7007979056838844710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_114
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 428
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3d873f029d5ddb0800000000000000
+      internalID: -4767665894954839123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_115
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 421
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee88263a4903d9190800000000000000
+      internalID: -7954147951911991058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_116
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 423
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa4b56ede647a640800000000000000
+      internalID: 5091115891351571108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_117
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 428
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c65a8bae4b486680800000000000000
+      internalID: -8761670273791797559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_118
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 427
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e09068ca1dafcb0800000000000000
+      internalID: -4829317111488115103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_119
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 430
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62149b12d7949ae70800000000000000
+      internalID: 9126906921628549414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_120
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 426
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4866f866c62f5dd0800000000000000
+      internalID: -2495233034933606326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_121
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 446
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb8c3f81dfae7e90800000000000000
+      internalID: -7025985054065259549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_122
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 441
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c419a92e3aeb4e600800000000000000
+      internalID: 496731470008324428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_123
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 423
+        width: 14
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e9be27235c4b8a0800000000000000
+      internalID: -6290185959062659455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_124
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 428
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0a7e01c2b9d68e0800000000000000
+      internalID: -1698530870884327238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_125
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 420
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df47d0845cb285e0800000000000000
+      internalID: -1908756220926799913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_126
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 423
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c825294289236f9a0800000000000000
+      internalID: -6199712207998922100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_127
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 392
+        width: 50
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55cd130f5a97e7c0800000000000000
+      internalID: -4042092407676877477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_128
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 322
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fa6f0898243c020800000000000000
+      internalID: 2360803788013874983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_129
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 323
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4209dcc32fb081f10800000000000000
+      internalID: 2240553949646917668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_130
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 338
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51846741b62824670800000000000000
+      internalID: 8521516841354807317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_131
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 319
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddda43af891aad90800000000000000
+      internalID: -7085822959003443754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_132
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 323
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb0cf9d1080b34e0800000000000000
+      internalID: -2000996805390890034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_133
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 290
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6825cf9c10444edf0800000000000000
+      internalID: -151921712949341562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_134
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 283
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a72a1b12553fa90800000000000000
+      internalID: -7281382569325462902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_135
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 282
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0772f8413107aea10800000000000000
+      internalID: 1939485816788035440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_136
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 280
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd5092714819d030800000000000000
+      internalID: 3519871253140757942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_137
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 280
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6667e97382b27c430800000000000000
+      internalID: 3803055862069491302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_138
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 180
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec743f71e48ae800800000000000000
+      internalID: 642472000890371303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_139
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 183
+        width: 57
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96243120410a4a640800000000000000
+      internalID: 5090369486630109801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_140
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 93
+        width: 147
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbe8f163436f2b20800000000000000
+      internalID: 3111815008593964027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_141
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 94
+        width: 556
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458ac268108210110800000000000000
+      internalID: 1225304560632637524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_142
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 147
+        width: 42
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f909066c4107d2820800000000000000
+      internalID: 2895093369998971039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_143
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 149
+        width: 12
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a931f142c8b5cd20800000000000000
+      internalID: 3298245446588250537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_144
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 34
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fda57d4a67ce4b00800000000000000
+      internalID: 814807841980657139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_145
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 35
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f5fe3e3d81775f0800000000000000
+      internalID: -759110713847357548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_146
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 33
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962e2df9cfb0d6f80800000000000000
+      internalID: -8111814174183333271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_147
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 31
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de78baf8348520020800000000000000
+      internalID: 2306503006363551725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_148
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 26
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b7f24d1809c20c0800000000000000
+      internalID: -4599142232167056546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_149
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 32
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a25cbdea3dd9dd820800000000000000
+      internalID: 2944683263867471146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: panda_assets_finished_150
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 17
+        width: 16
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24546cb7fbe9f9c50800000000000000
+      internalID: 6674227718038897986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      panda_assets_finished_0: -425231214883440505
+      panda_assets_finished_1: -1108935541390579443
+      panda_assets_finished_10: 1561565334537820320
+      panda_assets_finished_100: -8498835285840161949
+      panda_assets_finished_101: -5515160076889732414
+      panda_assets_finished_102: -3681437222728367090
+      panda_assets_finished_103: 4088123977979000619
+      panda_assets_finished_104: -1869471838542662098
+      panda_assets_finished_105: 1932529046932321982
+      panda_assets_finished_106: 5806072861863720853
+      panda_assets_finished_107: 528883434810337360
+      panda_assets_finished_108: -1989448159552141162
+      panda_assets_finished_109: -7748197877673668806
+      panda_assets_finished_11: -3646295622057265291
+      panda_assets_finished_110: 2806020319826454632
+      panda_assets_finished_111: 3696268029237375466
+      panda_assets_finished_112: 8981586608602102256
+      panda_assets_finished_113: -7007979056838844710
+      panda_assets_finished_114: -4767665894954839123
+      panda_assets_finished_115: -7954147951911991058
+      panda_assets_finished_116: 5091115891351571108
+      panda_assets_finished_117: -8761670273791797559
+      panda_assets_finished_118: -4829317111488115103
+      panda_assets_finished_119: 9126906921628549414
+      panda_assets_finished_12: 7170884685119605327
+      panda_assets_finished_120: -2495233034933606326
+      panda_assets_finished_121: -7025985054065259549
+      panda_assets_finished_122: 496731470008324428
+      panda_assets_finished_123: -6290185959062659455
+      panda_assets_finished_124: -1698530870884327238
+      panda_assets_finished_125: -1908756220926799913
+      panda_assets_finished_126: -6199712207998922100
+      panda_assets_finished_127: -4042092407676877477
+      panda_assets_finished_128: 2360803788013874983
+      panda_assets_finished_129: 2240553949646917668
+      panda_assets_finished_13: 2159177666280427171
+      panda_assets_finished_130: 8521516841354807317
+      panda_assets_finished_131: -7085822959003443754
+      panda_assets_finished_132: -2000996805390890034
+      panda_assets_finished_133: -151921712949341562
+      panda_assets_finished_134: -7281382569325462902
+      panda_assets_finished_135: 1939485816788035440
+      panda_assets_finished_136: 3519871253140757942
+      panda_assets_finished_137: 3803055862069491302
+      panda_assets_finished_138: 642472000890371303
+      panda_assets_finished_139: 5090369486630109801
+      panda_assets_finished_14: 6799333843839077548
+      panda_assets_finished_140: 3111815008593964027
+      panda_assets_finished_141: 1225304560632637524
+      panda_assets_finished_142: 2895093369998971039
+      panda_assets_finished_143: 3298245446588250537
+      panda_assets_finished_144: 814807841980657139
+      panda_assets_finished_145: -759110713847357548
+      panda_assets_finished_146: -8111814174183333271
+      panda_assets_finished_147: 2306503006363551725
+      panda_assets_finished_148: -4599142232167056546
+      panda_assets_finished_149: 2944683263867471146
+      panda_assets_finished_15: 3391119401074389365
+      panda_assets_finished_150: 6674227718038897986
+      panda_assets_finished_16: 8500329517802871205
+      panda_assets_finished_17: 4026736287498109901
+      panda_assets_finished_18: -197897142863188313
+      panda_assets_finished_19: -6527434168420786665
+      panda_assets_finished_2: -7545508793533561182
+      panda_assets_finished_20: 533320116158869353
+      panda_assets_finished_21: 5139062123745086563
+      panda_assets_finished_22: -5289265534598480696
+      panda_assets_finished_23: 5646699858950432731
+      panda_assets_finished_24: 3080741876436131234
+      panda_assets_finished_25: -8737730903165137333
+      panda_assets_finished_26: -49590545573485365
+      panda_assets_finished_27: -9112888045162217915
+      panda_assets_finished_28: -1834621983461282426
+      panda_assets_finished_29: -7729445493842904222
+      panda_assets_finished_3: 3445220685831052758
+      panda_assets_finished_30: -7148728437207216932
+      panda_assets_finished_31: -33058559379280632
+      panda_assets_finished_32: -3696802292908722437
+      panda_assets_finished_33: -9185481950636453445
+      panda_assets_finished_34: 2685566732642153449
+      panda_assets_finished_35: 2167566254416509396
+      panda_assets_finished_36: -1987871861996074256
+      panda_assets_finished_37: -1082653064670192389
+      panda_assets_finished_38: -2905968875349044704
+      panda_assets_finished_39: 8551033267647973941
+      panda_assets_finished_4: 1010141901121088671
+      panda_assets_finished_40: -3133425063206329891
+      panda_assets_finished_41: -3815728591326842837
+      panda_assets_finished_42: -4820985931386564899
+      panda_assets_finished_43: 234769193514404874
+      panda_assets_finished_44: -6649819708239469999
+      panda_assets_finished_45: -5413946365647598970
+      panda_assets_finished_46: 4124915603370550169
+      panda_assets_finished_47: -4542796499425172806
+      panda_assets_finished_48: 6426881570878758120
+      panda_assets_finished_49: 594000078627414421
+      panda_assets_finished_5: -7043728236384307667
+      panda_assets_finished_50: -6111185616817098351
+      panda_assets_finished_51: 1371230553013482252
+      panda_assets_finished_52: -5516076415429964588
+      panda_assets_finished_53: 6483676689853084436
+      panda_assets_finished_54: 1741115339936095610
+      panda_assets_finished_55: 7573417892795229757
+      panda_assets_finished_56: 2686966775743612999
+      panda_assets_finished_57: 7444544189620040263
+      panda_assets_finished_58: 8655894011026864994
+      panda_assets_finished_59: -9083072288069846288
+      panda_assets_finished_6: -5502370775481630508
+      panda_assets_finished_60: 7810637527547372725
+      panda_assets_finished_61: 8226779812203919759
+      panda_assets_finished_62: -1565746185052756544
+      panda_assets_finished_63: -1484572805195857042
+      panda_assets_finished_64: 5544306074787563320
+      panda_assets_finished_65: -5438645979689323846
+      panda_assets_finished_66: 1205390689626163600
+      panda_assets_finished_67: -3214144299654914504
+      panda_assets_finished_68: 1125881332439892820
+      panda_assets_finished_69: -483479768270492049
+      panda_assets_finished_7: 8688970802985637282
+      panda_assets_finished_70: 8546266906673547801
+      panda_assets_finished_71: 7095130781494577752
+      panda_assets_finished_72: -2196920738085417025
+      panda_assets_finished_73: 9100499624767679326
+      panda_assets_finished_74: -549978621737292102
+      panda_assets_finished_75: -3991443833530875436
+      panda_assets_finished_76: -222457460373990081
+      panda_assets_finished_77: -1249472727825049168
+      panda_assets_finished_78: -5939957483533343209
+      panda_assets_finished_79: -8247683679413044545
+      panda_assets_finished_8: -823937205195001790
+      panda_assets_finished_80: -4416539204240856587
+      panda_assets_finished_81: -8375467229023431006
+      panda_assets_finished_82: -6324918284135820516
+      panda_assets_finished_83: 2298052341363631276
+      panda_assets_finished_84: 5854048381953342276
+      panda_assets_finished_85: 3514247625675339834
+      panda_assets_finished_86: -6030196309875415970
+      panda_assets_finished_87: 5852467599560964082
+      panda_assets_finished_88: 1619886755203170368
+      panda_assets_finished_89: -6515116527795557909
+      panda_assets_finished_9: -8600155953786669210
+      panda_assets_finished_90: 5863301505381035954
+      panda_assets_finished_91: 6555952494798979099
+      panda_assets_finished_92: 6145770581618957072
+      panda_assets_finished_93: 1547804086841113964
+      panda_assets_finished_94: 4969654254427467266
+      panda_assets_finished_95: -287277202912186879
+      panda_assets_finished_96: -1296521868253140232
+      panda_assets_finished_97: -5126636150772603565
+      panda_assets_finished_98: -1141648875662623229
+      panda_assets_finished_99: 1373285433203768772
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

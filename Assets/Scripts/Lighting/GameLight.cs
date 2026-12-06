@@ -53,6 +53,7 @@ public class GameLight : MonoBehaviour
 
     [Header("Pulse (slow breathing)")]
     public bool pulse = false;
+    [Tooltip("How much the brightness pulses (0 to 1 of the intensity).")]
     [Range(0f, 1f)] public float pulseAmount = 0.2f;
     [Tooltip("Pulses per second.")]
     [Min(0f)] public float pulseSpeed = 0.5f;
