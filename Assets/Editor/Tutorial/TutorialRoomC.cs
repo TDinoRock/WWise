@@ -39,6 +39,9 @@ public static class TutorialRoomC
 
         Fill(m, 61, 16, 62, 16, '.');          // Gate C2 (61,16)
         Fill(m, 63, 10, 76, 22, '.');          // relay hall
+        Fill(m, 69, 23, 69, 25, '.');          // bonus vault: hidden wall (69,23), then (69,24), key room (68..70,25)
+        Fill(m, 68, 25, 68, 25, '.');
+        Fill(m, 70, 25, 70, 25, '.');
         Fill(m, 77, 16, 82, 16, '.');          // Gate C3 (77,16), Lock C (79,16), devil (81,16)
         Fill(m, 83, 9, 104, 23, '.');          // final hall
         Fill(m, 95, 24, 95, 25, '.');          // hidden wall (95,24) + target (95,25)
@@ -121,8 +124,8 @@ public static class TutorialRoomC
         Touch(torchCounter);
         Door gateC2 = P<Door>(level, root, "Gate", 61, 16, "Gate", "Gate_C2");
         Wire(torchCounter, torchCounter.onComplete, gateC2.Open);
-        Torch t1 = P<Torch>(level, root, "Torch", 36, 20, "Unlit torch", "Torch_C1");
-        Torch t2 = P<Torch>(level, root, "Torch", 52, 12, "Unlit torch", "Torch_C2");
+        Torch t1 = P<Torch>(level, root, "Torch", 36, 20, TorchLabel, "Torch_C1");
+        Torch t2 = P<Torch>(level, root, "Torch", 52, 12, TorchLabel, "Torch_C2");
         WireCounter(t1, t1.onLit, torchCounter);
         WireCounter(t2, t2.onLit, torchCounter);
         Pickup keyC = P<Pickup>(level, root, "Key", 40, 12, "Key C", "Key_C");
@@ -148,9 +151,11 @@ public static class TutorialRoomC
 
         // ---------------- step 4: final hall
         EnemyMover imp = P<EnemyMover>(level, root, "Imp", 92, 16, "Imp", "Imp_C");
-        imp.mode = EnemyMover.Mode.Chase;
-        imp.chaseRadius = 4;
+        imp.mode = EnemyMover.Mode.Wander;
+        imp.wanderRadius = 2;
         Touch(imp);
+        imp.GetComponent<Monster>().arrowCanDefeat = false; // only the Paladin defeats the imp
+        Touch(imp.GetComponent<Monster>());
         HiddenWall hidden = P<HiddenWall>(level, root, "HiddenWall", 95, 24, "Odd wall", "HiddenWall_C");
         GameObject shadow = (GameObject)UnityEditor.PrefabUtility.InstantiatePrefab(level.wallShadowPrefab, level.walls.transform);
         shadow.name = "Hidden Wall Shadow (" + hidden.name + ")";
@@ -170,6 +175,51 @@ public static class TutorialRoomC
         PlaceSign(level, root, X0, 94, 22, "Fungle: walk into the odd wall. Darcy: walk north onto the swirl to shoot what is behind it");
         PlaceSign(level, root, X0, 100, 15, "Svetlana: two devils and an imp. Lure the imp, then clear the way");
         PlaceTorches(level, root, X0, 94, 23, 96, 23, 95, 19, 94, 20, 96, 20, 104, 15, 104, 17, 112, 15, 112, 17, 84, 15, 84, 17);
+
+        AddBonusObjects(level, root);
+    }
+
+    // ---------------------------------------------------------------- bonus (never required)
+    // A second odd wall in the relay hall hides a vault with the BonusC key. The Wizard bumps it open (same trick as the
+    // final hall), anyone grabs the key and walks it to the Rogue, who opens the chest in the hall.
+    static HiddenWall PlaceHiddenWall(Level level, Transform root, int x, int y, string name)
+    {
+        HiddenWall hidden = P<HiddenWall>(level, root, "HiddenWall", x, y, "Odd wall", name);
+        GameObject shadow = (GameObject)UnityEditor.PrefabUtility.InstantiatePrefab(level.wallShadowPrefab, level.walls.transform);
+        shadow.name = "Hidden Wall Shadow (" + name + ")";
+        shadow.transform.position = CellCenter(level, X0 + x, y);
+        hidden.shadowCaster = shadow.GetComponent<UnityEngine.Rendering.Universal.ShadowCaster2D>();
+        Touch(hidden);
+        return hidden;
+    }
+
+    static void AddBonusObjects(Level level, Transform root)
+    {
+        PlaceHiddenWall(level, root, 69, 23, "HiddenWall_CBonus");
+        Pickup key = P<Pickup>(level, root, "Key", 69, 25, "Bonus key", "Key_BonusC");
+        key.itemName = "BonusC";
+        Touch(key);
+        Chest chest = P<Chest>(level, root, "Chest", 66, 21, "Locked chest", "Chest_BonusC");
+        chest.needsKey = true;
+        chest.keyName = "BonusC";
+        chest.goldInside = 50;
+        Touch(chest);
+        PlaceSign(level, root, X0, 67, 21, "Bonus chest: needs the BonusC key. Fungle: another odd wall hides it. Walk into it");
+    }
+
+    // Edits an already built Room C in place (no rebuild).
+    public static void PatchBonus(Level level)
+    {
+        Transform root = MakeRoot("Room C Objects");
+        if (root.Find("Key_BonusC") != null) return;
+        int[] cells = { 69, 23, 69, 24, 69, 25, 68, 25, 70, 25 };
+        for (int i = 0; i < cells.Length; i += 2)
+        {
+            level.walls.SetTile(Cell(X0 + cells[i], cells[i + 1]), null);
+            level.floor.SetTile(Cell(X0 + cells[i], cells[i + 1]), level.floorTile);
+        }
+        RebuildWallShadows(level, XMin, XMax, true);
+        AddBonusObjects(level, root);
     }
 
     // ---------------------------------------------------------------- route checks
@@ -274,7 +324,19 @@ public static class TutorialRoomC
         HashSet<Vector3Int> r6 = rc.Reach(Start, false, boulders[0], boulders[1], gate1, gate2, gate3, lockC, d1, gate4, d2);
         rc.Check("C step 4: final Stairs reachable only after everything, and load Pandemonium_Level",
             r6.Contains(rc.CellOf(finalStairs)) && finalStairs.loadSceneName == "Pandemonium_Level" && !r0.Contains(rc.CellOf(finalStairs)));
-        rc.Check("C: imp chases, devils are Paladin-only", imp.mode == EnemyMover.Mode.Chase && d1.IsDefeatedByTag("Paladin") && d2.IsDefeatedByTag("Paladin"));
+        // Bonus: never required, reachable with the extra steps.
+        HiddenWall hiddenBonus = Get<HiddenWall>("HiddenWall_CBonus");
+        Pickup bonusKey = Get<Pickup>("Key_BonusC");
+        Chest bonusChest = Get<Chest>("Chest_BonusC");
+        Vector3Int bk = rc.CellOf(bonusKey), hb = rc.CellOf(hiddenBonus);
+        rc.Check("C bonus: Stairs reachable with the bonus wall never touched (bonus never required)", r6.Contains(rc.CellOf(finalStairs)) && !r6.Contains(bk));
+        HashSet<Vector3Int> rb = rc.Reach(Start, false, boulders[0], boulders[1], gate1, gate2, hiddenBonus);
+        rc.Check("C bonus: Wizard can walk up to the odd wall (relay hall) and the key is reachable once it is revealed",
+            r2.Contains(hb + Vector3Int.down) && rb.Contains(bk) && !r2.Contains(bk));
+        rc.Check("C bonus: chest is in the relay hall (Rogue reaches it after Gate C2), needs BonusC (differs from Key C), 50 gold",
+            r2.Contains(rc.CellOf(bonusChest)) && bonusChest.needsKey && bonusChest.keyName == bonusKey.itemName && bonusKey.itemName != keyC.itemName && bonusChest.goldInside == 50);
+        rc.Check("C: imp wanders (radius 2) with no chokepoint in its box and only the Paladin defeats it; devils are Paladin-only",
+            imp.mode == EnemyMover.Mode.Wander && imp.wanderRadius == 2 && !imp.GetComponent<Monster>().arrowCanDefeat && !rc.WanderBoxHitsChokepoint(imp) && d1.IsDefeatedByTag("Paladin") && d2.IsDefeatedByTag("Paladin"));
         return rc;
     }
 

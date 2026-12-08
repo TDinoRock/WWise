@@ -165,6 +165,50 @@ public class TutorialRouteChecker
         return false;
     }
 
+    // Squares the enemy's route visits: straight lines between the patrol points, looping back to the first.
+    public HashSet<Vector3Int> RouteCells(EnemyMover mover)
+    {
+        HashSet<Vector3Int> cells = new HashSet<Vector3Int>();
+        Transform[] pts = mover.patrolPoints;
+        for (int i = 0; i < pts.Length; i++)
+        {
+            Vector3Int a = CellOf(pts[i]), b = CellOf(pts[(i + 1) % pts.Length]);
+            Vector3Int c = a;
+            cells.Add(c);
+            while (c.x != b.x) { c.x += b.x > c.x ? 1 : -1; cells.Add(c); }
+            while (c.y != b.y) { c.y += b.y > c.y ? 1 : -1; cells.Add(c); }
+        }
+        return cells;
+    }
+
+    // How many of the given squares lie on the arrow's flight line (range squares from "from" along "direction").
+    public int ArrowLineCells(Vector3Int from, Vector2Int direction, int range, HashSet<Vector3Int> squares)
+    {
+        int n = 0;
+        for (int i = 1; i <= range; i++)
+            if (squares.Contains(from + new Vector3Int(direction.x * i, direction.y * i, 0))) n++;
+        return n;
+    }
+
+    // A 1-wide corridor square: walkable, with walls on both sides of one axis and open along the other.
+    public bool IsChokepoint(Vector3Int c)
+    {
+        if (!CanStand(c, false)) return false;
+        bool l = CanStand(c + Vector3Int.left, false), r = CanStand(c + Vector3Int.right, false);
+        bool u = CanStand(c + Vector3Int.up, false), d = CanStand(c + Vector3Int.down, false);
+        return (!l && !r && u && d) || (l && r && !u && !d);
+    }
+
+    // True if any square the imp can wander onto (its start square +/- wanderRadius) is a 1-wide corridor.
+    public bool WanderBoxHitsChokepoint(EnemyMover imp)
+    {
+        Vector3Int home = CellOf(imp);
+        for (int x = -imp.wanderRadius; x <= imp.wanderRadius; x++)
+            for (int y = -imp.wanderRadius; y <= imp.wanderRadius; y++)
+                if (IsChokepoint(home + new Vector3Int(x, y, 0))) return true;
+        return false;
+    }
+
     // True if the event has a persistent listener aimed at the target object.
     public static bool WiresTo(UnityEventBase ev, Object target)
     {

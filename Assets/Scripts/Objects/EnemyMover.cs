@@ -31,6 +31,10 @@ public class EnemyMover : MonoBehaviour
     [Tooltip("A player closer than this many squares is chased.")]
     public int chaseRadius = 4;
 
+    [Tooltip("Flying enemies that kill the fairy attack it when it comes this many squares close " +
+             "(1 = next to the enemy, 0 = only on the same square).")]
+    [Min(0)] public int fairyAttackRange = 1;
+
     [Header("Level (found automatically if empty)")]
     [Tooltip("The level Grid.")]
     public Grid grid;
@@ -255,15 +259,18 @@ public class EnemyMover : MonoBehaviour
         {
             if (i >= PlayerMover.All.Count) continue;
             PlayerMover p = PlayerMover.All[i];
-            if (p.cell != cell) continue;
-
-            // The fairy is not a player: only flying killer monsters hurt it.
+            // The fairy is not a player: flying killer monsters attack it when it comes near.
             Fairy fairy = p.GetComponent<Fairy>();
             if (fairy != null)
             {
-                if (monster.isFlying && monster.killsFairy) fairy.Kill();
+                int dx = Mathf.Abs(p.cell.x - cell.x);
+                int dy = Mathf.Abs(p.cell.y - cell.y);
+                bool near = Mathf.Max(dx, dy) <= fairyAttackRange;
+                if (near && monster.isFlying && monster.killsFairy) fairy.Kill();
                 continue;
             }
+
+            if (p.cell != cell) continue;
 
             if (monster.IsDefeatedByTag(p.gameObject.tag))
             {
@@ -282,13 +289,7 @@ public class EnemyMover : MonoBehaviour
         Gizmos.color = Color.red;
         if (mode == Mode.Patrol && patrolPoints != null)
         {
-            for (int i = 0; i < patrolPoints.Length; i++)
-            {
-                if (patrolPoints[i] == null) continue;
-                Gizmos.DrawWireSphere(patrolPoints[i].position, 0.25f);
-                Transform next = patrolPoints[(i + 1) % patrolPoints.Length];
-                if (next != null) Gizmos.DrawLine(patrolPoints[i].position, next.position);
-            }
+            DrawPatrolRouteGizmo();
         }
         else if (mode == Mode.Wander)
         {
@@ -298,6 +299,40 @@ public class EnemyMover : MonoBehaviour
         else if (mode == Mode.Chase)
         {
             Gizmos.DrawWireSphere(transform.position, chaseRadius);
+        }
+    }
+
+    // Draws every square the patrol really flies over, step by step on the grid, the same way
+    // StepAlongPatrol moves (longer axis first). To edit the route, drag the patrol point
+    // children anywhere: each one counts as the square it sits in (yellow boxes).
+    private void DrawPatrolRouteGizmo()
+    {
+        Grid g = grid != null ? grid : FindAnyObjectByType<Grid>();
+        if (g == null) return;
+
+        Vector3Int at = g.WorldToCell(transform.position);
+        Vector3 half = new Vector3(0.5f, 0.5f, 0f);
+        for (int i = 0; i <= patrolPoints.Length; i++)
+        {
+            Transform point = patrolPoints[i % patrolPoints.Length];
+            if (point == null) continue;
+            Vector3Int goal = g.WorldToCell(point.position);
+
+            Gizmos.color = Color.yellow;
+            Gizmos.DrawWireCube(g.CellToWorld(goal) + half, new Vector3(0.9f, 0.9f, 0f));
+
+            // Walk square by square to the point, like the enemy does.
+            int guard = 0;
+            while (at != goal && guard++ < 200)
+            {
+                Vector3Int delta = goal - at;
+                Vector3Int step = Mathf.Abs(delta.x) >= Mathf.Abs(delta.y)
+                    ? new Vector3Int((int)Mathf.Sign(delta.x), 0, 0)
+                    : new Vector3Int(0, (int)Mathf.Sign(delta.y), 0);
+                Gizmos.color = Color.red;
+                Gizmos.DrawLine(g.CellToWorld(at) + half, g.CellToWorld(at + step) + half);
+                at += step;
+            }
         }
     }
 }

@@ -29,28 +29,16 @@ public class UIColorMixer : MonoBehaviour
     // Remember each text's own colour the first time we see it, so repeated refreshes never stack up
     private Dictionary<TMPro.TMP_Text, Color> originalTextColours = new Dictionary<TMPro.TMP_Text, Color>();
 
-    private void OnEnable()
-    {
-        // Refresh whenever the mixer values change (for example from the menu sliders)
-        ColorBlindSettings.Changed += Refresh;
-    }
+    // Refresh whenever the mixer values change (for example from the menu sliders)
+    private void OnEnable() { ColorBlindSettings.Changed += Refresh;}
 
-    private void OnDisable()
-    {
-        // Stop listening when this object is off so we never call into a dead object
-        ColorBlindSettings.Changed -= Refresh;
-    }
+    // Stop listening when this object is off so we never call into a dead object
+    private void OnDisable() { ColorBlindSettings.Changed -= Refresh; }
 
-    private void Start()
-    {
-        Refresh();
-    }
+    private void Start() { Refresh(); }
 
     // True when the object's layer is ticked in the layers box
-    public bool IsOnChosenLayer(GameObject obj)
-    {
-        return (layers.value & (1 << obj.layer)) != 0;
-    }
+    public bool IsOnChosenLayer(GameObject obj) { return (layers.value & (1 << obj.layer)) != 0;}
 
     /// <summary>
     /// Recolours every Image and text on the chosen layers using the current mixer.
@@ -64,10 +52,7 @@ public class UIColorMixer : MonoBehaviour
         UnityEngine.UI.Graphic[] graphics = Object.FindObjectsByType<UnityEngine.UI.Graphic>(FindObjectsInactive.Include);
         foreach (UnityEngine.UI.Graphic g in graphics)
         {
-            if (!IsOnChosenLayer(g.gameObject))
-            {
-                continue;
-            }
+            if (!IsOnChosenLayer(g.gameObject)) { continue; }
 
             // When "Also apply to the game world" is on, the whole-screen filter already recolours
             // canvases drawn by a camera. Mixing them here too would recolour them twice.
@@ -77,20 +62,14 @@ public class UIColorMixer : MonoBehaviour
 
             // TMP text is also a Graphic, so check for it first
             TMPro.TMP_Text t = g as TMPro.TMP_Text;
-            if (t != null)
-            {
-                RecolourText(t, mix);
-            }
-            else if (recolourImages && mixerMaterial != null)
-            {
+            if (t != null) { RecolourText(t, mix); }
+
+            else if (recolourImages && mixerMaterial != null) {
                 // null puts the image back on Unity's default UI material
                 g.material = mix ? mixerMaterial : null;
             }
 
-            if (logRecolouredObjects)
-            {
-                Debug.Log("UIColorMixer: " + g.name + " (layer " + LayerMask.LayerToName(g.gameObject.layer) + ")", g);
-            }
+            if (logRecolouredObjects) { Debug.Log("UIColorMixer: " + g.name + " (layer " + LayerMask.LayerToName(g.gameObject.layer) + ")", g); }
         }
 
         // 2) World text (TextMeshPro placed in the level, not on a Canvas).
@@ -98,41 +77,23 @@ public class UIColorMixer : MonoBehaviour
         TMPro.TextMeshPro[] worldTexts = Object.FindObjectsByType<TMPro.TextMeshPro>(FindObjectsInactive.Include);
         foreach (TMPro.TextMeshPro t in worldTexts)
         {
-            if (!IsOnChosenLayer(t.gameObject))
-            {
-                continue;
-            }
+            if (!IsOnChosenLayer(t.gameObject)) { continue; }
 
             RecolourText(t, !worldOn);
 
-            if (logRecolouredObjects)
-            {
-                Debug.Log("UIColorMixer: " + t.name + " (layer " + LayerMask.LayerToName(t.gameObject.layer) + ")", t);
-            }
+            if (logRecolouredObjects) { Debug.Log("UIColorMixer: " + t.name + " (layer " + LayerMask.LayerToName(t.gameObject.layer) + ")", t); }
         }
     }
 
     // Sets a text's colour to its original colour, run through the mixer when mix is true
     private void RecolourText(TMPro.TMP_Text t, bool mix)
     {
-        if (!recolourText)
-        {
-            return;
-        }
+        if (!recolourText) { return; }
 
         // Store the original colour only once, the first time this text is seen
-        if (!originalTextColours.ContainsKey(t))
-        {
-            originalTextColours[t] = t.color;
-        }
+        if (!originalTextColours.ContainsKey(t)) { originalTextColours[t] = t.color; }
 
-        if (mix)
-        {
-            t.color = ColorBlindSettings.Mix(originalTextColours[t]);
-        }
-        else
-        {
-            t.color = originalTextColours[t];
-        }
+        if (mix) { t.color = ColorBlindSettings.Mix(originalTextColours[t]); }
+        else { t.color = originalTextColours[t]; }
     }
 }

@@ -24,6 +24,10 @@ public class Fairy : MonoBehaviour
     [Tooltip("Seconds the fairy pauses at each spot before flying to the next random one.")]
     [Min(0f)] public float searchPause = 0.5f;
 
+    [Tooltip("Search only goes to squares this close to where the Wizard summoned the fairy (in squares). Keeps her in her own room, " +
+             "so she can't wander off through an open doorway into another room. Must reach the farthest torch or key she should find.")]
+    [Min(1)] public int searchRadius = 30;
+
     [Header("Pick up")]
     [Tooltip("Tag on small items the fairy may pick up (e.g. keys). Bigger collectables like gold use a different tag and are for players only.")]
     public string pickupTag = "FairyPickup";
@@ -45,6 +49,8 @@ public class Fairy : MonoBehaviour
     private Pickup targetPickup;
     private PlayerMover returnTarget;
     private System.Action onReturned;
+    private Vector3Int searchOrigin;
+    private bool hasSearchOrigin;
 
     private void Awake()
     {
@@ -52,6 +58,13 @@ public class Fairy : MonoBehaviour
         mover.canCrossPits = true;
         mover.movementLocked = true; // never driven by buttons, only by commands
         if (wallMask == 0) wallMask = LayerMask.GetMask("SolidObstacle");
+    }
+
+    /// <summary>Where the fairy was summoned: Search never goes farther than Search Radius from here.</summary>
+    public void SetSearchOrigin(Vector3Int square)
+    {
+        searchOrigin = square;
+        hasSearchOrigin = true;
     }
 
     // ---------------------------------------------------------------- commands
@@ -127,6 +140,8 @@ public class Fairy : MonoBehaviour
         pauseTimer = 0f;
 
         List<Vector3Int> squares = GridPath.Reachable(mover.cell, mover.CanEnter);
+        if (hasSearchOrigin)
+            squares.RemoveAll(s => Mathf.Abs(s.x - searchOrigin.x) > searchRadius || Mathf.Abs(s.y - searchOrigin.y) > searchRadius);
         if (squares.Count <= 1) return;
         Vector3Int goal = squares[Random.Range(0, squares.Count)];
         path = GridPath.FindPath(mover.cell, goal, mover.CanEnter);

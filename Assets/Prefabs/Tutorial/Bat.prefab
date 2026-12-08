@@ -140,11 +140,11 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
-  m_characterSpacing: 0
+  m_characterSpacing: 10
   m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
@@ -220,6 +220,7 @@ GameObject:
   - component: {fileID: 8279900319888704663}
   - component: {fileID: 7015972321827099580}
   - component: {fileID: 4524952787432103780}
+  - component: {fileID: 4862941793201044281}
   m_Layer: 0
   m_Name: Bat
   m_TagString: FlyingEnemy
@@ -328,3 +329,30 @@ MonoBehaviour:
   onDefeated:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &4862941793201044281
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7123468376005720264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81a164cf74e1a8c4b85b2ccd6106774e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyMover
+  mode: 0
+  stepTime: 0.4
+  patrolPoints: []
+  wanderRadius: 3
+  pauseSeconds: 0.5
+  chaseRadius: 4
+  fairyAttackRange: 1
+  grid: {fileID: 0}
+  floor: {fileID: 0}
+  walls: {fileID: 0}
+  pits: {fileID: 0}
+  cell: {x: 0, y: 0, z: 0}
+  homeCell: {x: 0, y: 0, z: 0}
+  isMoving: 0
+  patrolIndex: 0

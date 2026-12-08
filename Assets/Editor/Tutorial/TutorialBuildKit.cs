@@ -144,34 +144,66 @@ public static class TutorialBuildKit
                 level.decor.SetTile(cell, null);
             }
         }
-        DestroyShadows(level, xMin, xMax);
+        DestroyShadows(level, xMin, xMax, false);
     }
 
-    static void DestroyShadows(Level level, int xMin, int xMax)
+    static void DestroyShadows(Level level, int xMin, int xMax, bool keepHiddenWallShadows)
     {
         Transform parent = level.walls.transform;
         for (int i = parent.childCount - 1; i >= 0; i--)
         {
             Transform child = parent.GetChild(i);
+            if (keepHiddenWallShadows && child.name.StartsWith("Hidden Wall Shadow")) continue;
             int cx = Mathf.FloorToInt(child.position.x);
             if (cx >= xMin && cx <= xMax) Object.DestroyImmediate(child.gameObject);
         }
     }
 
-    // One shadow caster per wall that touches open floor (the Walls tilemap merges them into one shadow).
-    public static void RebuildWallShadows(Level level, int xMin, int xMax)
+    // Shadow casters for every wall that touches open floor (the Walls tilemap merges them into one shadow).
+    // Neighbouring wall squares are merged into rectangles (the 1x1 WallShadow prefab, scaled): the same shadow with
+    // roughly a tenth of the casters. Thousands of single-square casters dropped the Editor to ~4 fps.
+    // A rectangle never leaves [xMin, xMax], so rebuilding one room range never cuts a neighbour's caster in half.
+    public static void RebuildWallShadows(Level level, int xMin, int xMax, bool keepHiddenWallShadows = false)
     {
-        DestroyShadows(level, xMin, xMax);
+        DestroyShadows(level, xMin, xMax, keepHiddenWallShadows);
+        // The Walls' CompositeShadowCaster2D re-merges every caster each frame: with this 360-wide level it cost ~190 ms
+        // a frame (5 fps in the Editor, 65 fps without). Plain casters give the same shadows without it.
+        UnityEngine.Rendering.Universal.CompositeShadowCaster2D composite = level.walls.GetComponent<UnityEngine.Rendering.Universal.CompositeShadowCaster2D>();
+        if (composite != null) Object.DestroyImmediate(composite);
+        int height = RoomHeight;
+        bool[,] want = new bool[xMax - xMin + 1, height];
         for (int x = xMin; x <= xMax; x++)
-        {
-            for (int y = 0; y < RoomHeight; y++)
+            for (int y = 0; y < height; y++)
             {
                 Vector3Int cell = new Vector3Int(x, y, 0);
-                if (!level.walls.HasTile(cell) || !TouchesOpenCell(level, cell)) continue;
+                want[x - xMin, y] = level.walls.HasTile(cell) && TouchesOpenCell(level, cell);
+            }
+
+        for (int y = 0; y < height; y++)
+        {
+            for (int x = xMin; x <= xMax; x++)
+            {
+                if (!want[x - xMin, y]) continue;
+                int x2 = x;
+                while (x2 + 1 <= xMax && want[x2 + 1 - xMin, y]) x2++;
+                int y2 = y;
+                while (y2 + 1 < height && RowFree(want, xMin, x, x2, y2 + 1)) y2++;
+                for (int yy = y; yy <= y2; yy++)
+                    for (int xx = x; xx <= x2; xx++) want[xx - xMin, yy] = false;
+
                 GameObject shadow = (GameObject)PrefabUtility.InstantiatePrefab(level.wallShadowPrefab, level.walls.transform);
-                shadow.transform.position = CellCenter(level, x, y);
+                Vector3 a = CellCenter(level, x, y), b = CellCenter(level, x2, y2);
+                shadow.transform.position = (a + b) * 0.5f;
+                shadow.transform.localScale = new Vector3(x2 - x + 1, y2 - y + 1, 1f);
+                x = x2;
             }
         }
+    }
+
+    static bool RowFree(bool[,] want, int xMin, int x1, int x2, int y)
+    {
+        for (int x = x1; x <= x2; x++) if (!want[x - xMin, y]) return false;
+        return true;
     }
 
     static bool TouchesOpenCell(Level level, Vector3Int cell)
@@ -235,6 +267,8 @@ public static class TutorialBuildKit
         TMP_Text tmp = label.GetComponent<TMP_Text>();
         if (tmp == null) return;
         tmp.text = text;
+        tmp.fontStyle |= FontStyles.Bold; // all text is bold with spacing 10
+        tmp.characterSpacing = 10f;
         Touch(tmp);
     }
 
@@ -244,7 +278,7 @@ public static class TutorialBuildKit
         Transform[] points = new Transform[cells.Length];
         for (int i = 0; i < cells.Length; i++)
         {
-            GameObject point = new GameObject("PatrolPoint_" + i);
+            GameObject point = new GameObject("Patrol Point " + (i + 1));
             point.transform.SetParent(mover.transform, false);
             point.transform.position = CellCenter(level, cells[i].x, cells[i].y);
             points[i] = point.transform;
@@ -294,10 +328,13 @@ public static class TutorialBuildKit
     }
 
     // ---------------------------------------------------------------- small shared builders (x offset = room's first column)
+    // Every torch starts unlit; only the fairy lights them, and they stay lit.
+    public const string TorchLabel = "Torch: fairy can light";
+
     public static void PlaceTorches(Level level, Transform root, int ox, params int[] xy)
     {
         for (int i = 0; i + 1 < xy.Length; i += 2)
-            Place(level, "Torch_Lit", ox + xy[i], xy[i + 1], root, "Torch");
+            Place(level, "Torch", ox + xy[i], xy[i + 1], root, TorchLabel);
     }
 
     public static void PlaceSign(Level level, Transform root, int ox, int x, int y, string text)

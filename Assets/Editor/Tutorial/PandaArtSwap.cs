@@ -206,16 +206,23 @@ public static class PandaArtSwap
 
         Save(First<Boulder>(), "Boulder", null);
         Save(devil, "Devil", go => { var m = go.GetComponent<Monster>(); m.defeatedOnContactBy = new[] { "Paladin" }; m.arrowCanDefeat = false; });
-        Save(bat, "Bat", go => { var m = go.GetComponent<Monster>(); m.defeatedOnContactBy = new string[0]; m.arrowCanDefeat = true; });
+        Save(bat, "Bat", go =>
+        {
+            var m = go.GetComponent<Monster>(); m.defeatedOnContactBy = new string[0]; m.arrowCanDefeat = true;
+            // Stationary bat: a Patrol mover with no points stays put but still attacks the fairy when near.
+            var mover = go.GetComponent<EnemyMover>() != null ? go.GetComponent<EnemyMover>() : go.AddComponent<EnemyMover>();
+            mover.mode = EnemyMover.Mode.Patrol;
+        });
         Save(devil, "Imp", go =>
         {
             var m = go.GetComponent<Monster>();
             m.defeatedOnContactBy = new[] { "Paladin" };
-            m.arrowCanDefeat = true;
+            m.arrowCanDefeat = false; // only the Paladin defeats the imp
             m.blocksMovement = false; // roaming enemies must not block, or they wall players in
             go.GetComponent<SpriteRenderer>().sprite = Icon("Devil_B");
             var mover = go.AddComponent<EnemyMover>();
             mover.mode = EnemyMover.Mode.Wander;
+            mover.wanderRadius = 2;
         });
         Save(bat, "PatrolBat", go =>
         {
@@ -232,7 +239,6 @@ public static class PandaArtSwap
         Save(First<MagicButton>(), "MagicButton", go => go.GetComponent<MagicButton>().isActive = false);
         Save(First<ShootingTarget>(), "Target", go => go.GetComponent<ShootingTarget>().isHit = false);
         Save(First<Torch>(), "Torch", go => { var t = go.GetComponent<Torch>(); t.isLit = false; go.GetComponent<SpriteRenderer>().sprite = t.unlitSprite; });
-        Save(First<Torch>(), "Torch_Lit", go => { var t = go.GetComponent<Torch>(); t.isLit = true; go.GetComponent<SpriteRenderer>().sprite = t.litSprite; });
         Save(First<HiddenWall>(), "HiddenWall", go => { go.GetComponent<HiddenWall>().isRevealed = false; go.GetComponent<SpriteRenderer>().enabled = true; });
         Save(First<Pickup>(), "Key", go => { var p = go.GetComponent<Pickup>(); p.itemName = "Key"; p.pickableByPlayers = true; p.isHeld = false; });
         Save(First<EventSquare>(), "EventSquare", go => go.GetComponent<EventSquare>().isMarked = false);

@@ -113,7 +113,7 @@ MonoBehaviour:
   isFlying: 0
   defeatedOnContactBy:
   - Paladin
-  arrowCanDefeat: 1
+  arrowCanDefeat: 0
   killsFairy: 1
   defeatedSprite: {fileID: 21300000, guid: 7f61f74e391645845a8a5d907c68a7f9, type: 3}
   defeatedShowSeconds: 1
@@ -136,9 +136,10 @@ MonoBehaviour:
   mode: 1
   stepTime: 0.4
   patrolPoints: []
-  wanderRadius: 3
+  wanderRadius: 2
   pauseSeconds: 0.5
   chaseRadius: 4
+  fairyAttackRange: 1
   grid: {fileID: 0}
   floor: {fileID: 0}
   walls: {fileID: 0}
@@ -287,11 +288,11 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
-  m_characterSpacing: 0
+  m_characterSpacing: 10
   m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0

@@ -74,6 +74,7 @@ public class WizardFairy : MonoBehaviour
 
         fairy.gameObject.SetActive(true);
         fairy.mover.SnapTo(wizard.cell);
+        fairy.SetSearchOrigin(wizard.cell);
         fairyOut = true;
 
         // The Wizard stands completely still while the fairy is out.

@@ -37,6 +37,8 @@ public static class TutorialRoomB
         Fill(m, 38, 13, 58, 19, '.');
         Fill(m, 42, 14, 43, 18, '_');
         Fill(m, 50, 13, 51, 16, '_');
+        // Bonus nook (x56..58, y13..15): walled in on the west; its south side is three bonus gates (56..58,16).
+        Fill(m, 55, 13, 55, 15, '#');
 
         // Torch gate corridor down to the boulder hall.
         Fill(m, 28, 10, 28, 12, '.');
@@ -123,7 +125,7 @@ public static class TutorialRoomB
         int[] torchCells = { 46, 18, 54, 14, 56, 18 };
         for (int i = 0; i < 3; i++)
         {
-            Torch t = P<Torch>(level, root, "Torch", torchCells[i * 2], torchCells[i * 2 + 1], "Unlit torch", "Torch_B_Wing" + (i + 1));
+            Torch t = P<Torch>(level, root, "Torch", torchCells[i * 2], torchCells[i * 2 + 1], TorchLabel, "Torch_B_Wing" + (i + 1));
             WireCounter(t, t.onLit, torchCounter);
         }
         PlaceSign(level, root, X0, 27, 15, "Fungle: send the fairy over the pit (Up = search, Right = light a torch) once the bat is gone");
@@ -143,9 +145,11 @@ public static class TutorialRoomB
         Touch(reset);
         P<Monster>(level, root, "Devil", 49, 5, "Devil", "Devil_B2");
         EnemyMover imp = P<EnemyMover>(level, root, "Imp", 32, 6, "Imp", "Imp_B");
-        imp.mode = EnemyMover.Mode.Chase;
-        imp.chaseRadius = 4;
+        imp.mode = EnemyMover.Mode.Wander;
+        imp.wanderRadius = 2;
         Touch(imp);
+        imp.GetComponent<Monster>().arrowCanDefeat = false; // only the Paladin defeats the imp
+        Touch(imp.GetComponent<Monster>());
         PlaceSign(level, root, X0, 35, 7, "Svetlana: push the boulder east onto the plate. If it jams, step on the square below it to roll it back");
         PlaceSign(level, root, X0, 46, 7, "Svetlana: the devil behind the gate is yours too");
         PlaceTorches(level, root, X0, 41, 4, 41, 6, 34, 4, 47, 4, 47, 6, 29, 9);
@@ -181,6 +185,42 @@ public static class TutorialRoomB
         PlaceSign(level, root, X0, 70, 25, "Darcy: shoot the bat from the swirl. Fungle: fairy, Left = pick up the key");
         PlaceSign(level, root, X0, 114, 18, "Valefar: the exit lock needs the Stairs key");
         PlaceTorches(level, root, X0, 79, 19, 89, 19, 79, 29, 89, 29, 73, 24, 117, 15, 117, 17, 62, 16);
+
+        AddBonusObjects(level, root);
+    }
+
+    // ---------------------------------------------------------------- bonus (never required)
+    // Sealed nook in the dark wing holds the BonusB key. An EXTRA torch (not part of the 3-torch counter) opens its gate,
+    // so the fairy lights a 4th torch, fetches the key, Wizard hands it to the Rogue, Rogue opens the chest in the lane hall.
+    static void AddBonusObjects(Level level, Transform root, bool withChest = true)
+    {
+        Door gate1 = P<Door>(level, root, "Gate", 56, 16, "Gate", "Gate_B_Bonus");
+        Door gate2 = P<Door>(level, root, "Gate", 57, 16, "Gate", "Gate_B_Bonus2");
+        Door gate3 = P<Door>(level, root, "Gate", 58, 16, "Gate", "Gate_B_Bonus3");
+        Torch torch = P<Torch>(level, root, "Torch", 52, 18, TorchLabel, "Torch_B_Bonus");
+        Wire(torch, torch.onLit, gate1.Open);
+        Wire(torch, torch.onLit, gate2.Open);
+        Wire(torch, torch.onLit, gate3.Open);
+        Pickup key = P<Pickup>(level, root, "Key", 57, 15, "Bonus key", "Key_BonusB");
+        key.itemName = "BonusB";
+        Touch(key);
+        if (!withChest) return;
+        Chest chest = P<Chest>(level, root, "Chest", 22, 18, "Locked chest", "Chest_BonusB");
+        chest.needsKey = true;
+        chest.keyName = "BonusB";
+        chest.goldInside = 50;
+        Touch(chest);
+        PlaceSign(level, root, X0, 23, 17, "Bonus chest: needs the BonusB key. Fungle: a sealed nook in the dark wing hides it. Light the extra torch near it");
+    }
+
+    // Edits an already built Room B in place (no rebuild).
+    public static void PatchBonus(Level level)
+    {
+        Transform root = MakeRoot("Room B Objects");
+        if (root.Find("Gate_B_Bonus3") != null) return;
+        for (int y = 13; y <= 15; y++) { level.walls.SetTile(Cell(X0 + 55, y), level.wallTile); level.floor.SetTile(Cell(X0 + 55, y), null); }
+        RebuildWallShadows(level, XMin, XMax, true);
+        AddBonusObjects(level, root, root.Find("Chest_BonusB") == null);
     }
 
     // ---------------------------------------------------------------- route checks
@@ -268,7 +308,8 @@ public static class TutorialRoomB
         rc.Check("B step 5: Wizard hall not reachable with Gate W open but devil 2 alive", !r5a.Contains(V(50, 5)));
         HashSet<Vector3Int> r5 = rc.Reach(start, false, d1, lockB, torchGate, gateW, d2);
         rc.Check("B step 5: Wizard hall reachable after plate + devil 2", r5.Contains(V(50, 5)));
-        rc.Check("B step 5: imp chases (radius 4) and ground devils/imp are Paladin-defeatable", imp.mode == EnemyMover.Mode.Chase && imp.chaseRadius == 4 && imp.GetComponent<Monster>().IsDefeatedByTag("Paladin"));
+        rc.Check("B step 5: imp wanders (radius 2), only the Paladin defeats it, its wander box covers no 1-wide chokepoint",
+            imp.mode == EnemyMover.Mode.Wander && imp.wanderRadius == 2 && !imp.GetComponent<Monster>().arrowCanDefeat && imp.GetComponent<Monster>().IsDefeatedByTag("Paladin") && !rc.WanderBoxHitsChokepoint(imp));
 
         // Step 6: timed button + target through Gate T.
         Vector3Int tsq = rc.CellOf(targetSq);
@@ -296,6 +337,23 @@ public static class TutorialRoomB
         rc.Check("B step 7: Stairs lock matches the Stairs key; exit passage NOT reachable before", lockStairs.keyName == keyStairs.itemName && !r6.Contains(V(119, 16)));
         HashSet<Vector3Int> r7 = rc.Reach(start, false, d1, lockB, torchGate, gateW, d2, pitGate, lockStairs);
         rc.Check("B step 7: passage and Room C's entrance square reachable after the Stairs lock", r7.Contains(V(119, 16)));
+        // Bonus: never required, reachable with the extra steps.
+        Door gateBonus = Get<Door>("Gate_B_Bonus"), gateBonus2 = Get<Door>("Gate_B_Bonus2"), gateBonus3 = Get<Door>("Gate_B_Bonus3");
+        Torch bonusTorch = Get<Torch>("Torch_B_Bonus");
+        Pickup bonusKey = Get<Pickup>("Key_BonusB");
+        Chest bonusChest = Get<Chest>("Chest_BonusB");
+        Vector3Int bk = rc.CellOf(bonusKey);
+        rc.Check("B bonus: exit is reachable with the nook gates never opened (bonus never required)", r7.Contains(V(119, 16)) && !r7.Contains(bk));
+        rc.Check("B bonus: bonus torch is not part of the 3-torch counter and opens only the three nook gates",
+            !TutorialRouteChecker.WiresTo(bonusTorch.onLit, torchCounter) && TutorialRouteChecker.WiresTo(bonusTorch.onLit, gateBonus) && TutorialRouteChecker.WiresTo(bonusTorch.onLit, gateBonus2)
+            && TutorialRouteChecker.WiresTo(bonusTorch.onLit, gateBonus3) && torchCounter.required == 3);
+        HashSet<Vector3Int> flyOpen = rc.Reach(wizardSpot, true, d1, lockB, gateBonus, gateBonus2, gateBonus3);
+        rc.Check("B bonus: fairy cannot reach the key with the nook gates shut, can once they are open, and a square just outside sees it",
+            !rc.Reach(wizardSpot, true, d1, lockB).Contains(bk) && flyOpen.Contains(bk) && rc.FairyCanSee(flyOpen, bk, 6f));
+        rc.Check("B bonus: bonus torch is flyable and visible, key cannot be walked to",
+            fly.Contains(rc.CellOf(bonusTorch)) && rc.FairyCanSee(fly, rc.CellOf(bonusTorch), 6f) && !r2.Contains(rc.CellOf(bonusTorch)) && !r6.Contains(bk));
+        rc.Check("B bonus: chest is reachable by the Rogue right after Lock B, needs BonusB (differs from Key B / Stairs key)",
+            r2.Contains(rc.CellOf(bonusChest)) && bonusChest.needsKey && bonusChest.keyName == bonusKey.itemName && bonusKey.itemName != keyB.itemName && bonusKey.itemName != keyStairs.itemName && bonusChest.goldInside == 50);
         rc.Check("B: entrance list has trapdoor in + back entrance", Get<RoomEntrance>("Entrance_B_in") != null && Get<RoomEntrance>("Entrance_B_back").room != null);
         return rc;
     }

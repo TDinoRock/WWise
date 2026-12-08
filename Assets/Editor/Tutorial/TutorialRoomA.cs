@@ -67,7 +67,7 @@ public static class TutorialRoomA
         m.Fill(78, 6, 78, 9, '.');                                     // Rogue seal alcove (lock)
         m.Fill(82, 3, 88, 9, '_');                                     // pit with the Seal key island
         m.Set(85, 6, '.');
-        m.Fill(94, 2, 97, 9, '.');                                     // bonus platform (chest)
+        m.Fill(90, 2, 97, 9, '.');                                     // bonus platform (chest + Ranger square)
         m.Fill(98, 3, 110, 9, '_');                                    // bonus pit with the Bonus key island
         m.Set(104, 6, '.');
 
@@ -112,7 +112,16 @@ public static class TutorialRoomA
     static void Lit(Level level, Transform root, params int[] xy)
     {
         for (int i = 0; i + 1 < xy.Length; i += 2)
-            Place(level, "Torch_Lit", xy[i], xy[i + 1], root, "Torch");
+            Place(level, "Torch", xy[i], xy[i + 1], root, TorchLabel);
+    }
+
+    // Teaches the torch rule before the pit lesson: a torch the Wizard can walk right up to (it does not block),
+    // plus signs. Off every chokepoint, so nothing gets blocked. Also used to patch an existing scene in place.
+    public static void AddWizardDemo(Level level, Transform root)
+    {
+        Place(level, "Torch", 54, 27, root, TorchLabel, "Torch_Wizard_Demo");
+        Place(level, "Sign", 56, 29, root, "Only Fungle's fairy can light torches. Send the fairy out (tilt), press Right near a torch. Lit torches stay lit.", "Sign_Wizard_Start");
+        Place(level, "Sign", 55, 27, root, "Fungle can't light it by walking. Try the fairy!", "Sign_Wizard_Demo");
     }
 
     static void Sign(Level level, Transform root, int x, int y, string text)
@@ -150,7 +159,7 @@ public static class TutorialRoomA
         hiddenWall.shadowCaster = hiddenShadow.GetComponent<UnityEngine.Rendering.Universal.ShadowCaster2D>();
         Touch(hiddenWall);
 
-        Torch wizardTorch = Place<Torch>(level, "Torch", 52, 19, root, "Unlit torch", "Torch_Wizard");
+        Torch wizardTorch = Place<Torch>(level, "Torch", 52, 19, root, TorchLabel, "Torch_Wizard");
         Door wizardGate1 = Place<Door>(level, "Gate", 43, 19, root, "Gate", "Gate_Wizard_1");
         MagicButton wizardButton = Place<MagicButton>(level, "MagicButton", 40, 19, root, "Magic button", "Button_Wizard");
         Door wizardGate2 = Place<Door>(level, "Gate", 40, 17, root, "Gate", "Gate_Wizard_2");
@@ -158,6 +167,8 @@ public static class TutorialRoomA
         Wire(wizardButton, wizardButton.onActivated, wizardGate2.Open);
         Sign(level, root, 49, 24, "Fungle: walk into the odd wall. Fairy: Up = search, Right = light a torch");
         Lit(level, root, 47, 22, 49, 22, 48, 18, 51, 20, 41, 19, 39, 19);
+
+        AddWizardDemo(level, root);
 
         // ---------------- Ranger cell: event square facing a target across a pit
         EventSquare rangerSquare = Place<EventSquare>(level, "EventSquare", 54, 5, root, "Shooting square", "EventSquare_Ranger");
@@ -208,20 +219,22 @@ public static class TutorialRoomA
         Pickup bonusKey = Place<Pickup>(level, "Key", 104, 6, root, "Bonus key", "Key_Bonus");
         bonusKey.itemName = "Bonus";
         Touch(bonusKey);
-        Chest bonusChest = Place<Chest>(level, "Chest", 97, 6, root, "Locked chest", "Chest_Bonus");
+        Chest bonusChest = Place<Chest>(level, "Chest", 96, 6, root, "Locked chest", "Chest_Bonus");
         bonusChest.needsKey = true;
         bonusChest.keyName = "Bonus";
         bonusChest.goldInside = 50;
         Touch(bonusChest);
-        EventSquare bonusSquare = Place<EventSquare>(level, "EventSquare", 95, 4, root, "Shooting square", "EventSquare_Bonus");
+        EventSquare bonusSquare = Place<EventSquare>(level, "EventSquare", 91, 4, root, "Shooting square", "EventSquare_Bonus");
         bonusSquare.isMarked = true;
         Touch(bonusSquare);
-        EnemyMover bat = Place<EnemyMover>(level, "PatrolBat", 98, 4, root, "Bat", "Bat_Bonus");
-        SetPatrol(level, bat, new Vector2Int(98, 4), new Vector2Int(109, 4), new Vector2Int(109, 8), new Vector2Int(98, 8));
+        EnemyMover bat = Place<EnemyMover>(level, "PatrolBat", 95, 4, root, "Bat", "Bat_Bonus");
+        SetPatrol(level, bat, new Vector2Int(95, 4), new Vector2Int(109, 4), new Vector2Int(109, 8), new Vector2Int(95, 8));
 
         EnemyMover imp = Place<EnemyMover>(level, "Imp", 90, 16, root, "Imp", "Imp_Hub");
         imp.mode = EnemyMover.Mode.Wander;
-        imp.wanderRadius = 3;
+        imp.wanderRadius = 2;
+        imp.GetComponent<Monster>().arrowCanDefeat = false; // only the Paladin defeats the imp
+        Touch(imp.GetComponent<Monster>());
         Touch(imp);
 
         // Hub signs and torches
@@ -232,6 +245,7 @@ public static class TutorialRoomA
         Sign(level, root, 86, 10, "Seal key across the pit");
         Sign(level, root, 105, 21, "Darcy: go up, then west onto the swirl to shoot the target");
         Sign(level, root, 95, 9, "Bonus chest: needs the Bonus key. Mind the bat");
+        Sign(level, root, 91, 3, "Darcy: shoot the bat from here. Then the chest is safe.");
         Sign(level, root, 116, 18, "The exit opens when all four seals are done");
         Lit(level, root, 67, 21, 69, 21, 69, 10, 71, 10, 77, 10, 79, 10, 82, 10, 88, 10,
             97, 27, 100, 27, 102, 27, 94, 3, 97, 8, 117, 15, 117, 17, 62, 16);
@@ -256,8 +270,8 @@ public static class TutorialRoomA
         Wire(sealKey, sealKey.onPickedUp, keyHint.Trigger);
 
         DialogueTrigger bonusHint = MakeDialogue(level, root, "Dialogue_BonusChest", 64, 17, paladin,
-            "Svetlana: That chest is locked tight... maybe Fungle's fairy can reach the other key.");
-        TriggerSquare bonusSquareTrigger = Place<TriggerSquare>(level, "TriggerSquare", 96, 7, root, null, "Trigger_BonusChest");
+            "Svetlana: That bat guards the chest. Darcy, shoot it from the marked square, and keep the fairy away until it's gone.");
+        TriggerSquare bonusSquareTrigger = Place<TriggerSquare>(level, "TriggerSquare", 92, 6, root, null, "Trigger_BonusChest");
         bonusSquareTrigger.onlyOnce = true;
         Touch(bonusSquareTrigger);
         Wire(bonusSquareTrigger, bonusSquareTrigger.onTriggered, bonusHint.Trigger);
@@ -339,6 +353,7 @@ public static class TutorialRoomA
         rc.Check("Chest in Rogue cell is reachable", rc.Reach(rogue, false).Contains(rc.CellOf(Get<Chest>("Chest_Rogue"))));
 
         // ---- Wizard
+        rc.Check("Wizard can walk up to the demo torch (it does not block)", rc.Reach(V(WizardStart), false).Contains(rc.CellOf(Get<Torch>("Torch_Wizard_Demo"))));
         HiddenWall hidden = Get<HiddenWall>("HiddenWall_Wizard");
         Torch torch = Get<Torch>("Torch_Wizard");
         Door gate1 = Get<Door>("Gate_Wizard_1");
@@ -415,8 +430,18 @@ public static class TutorialRoomA
         rc.Check("Bonus chest is reachable by the Rogue and needs the Bonus key", hub.Contains(rc.CellOf(bonusChest)) && bonusChest.needsKey && bonusChest.keyName == bonusKey.itemName);
         rc.Check("Bonus chest key cannot open main-route locks (names differ)", bonusKey.itemName != sealLock.keyName && bonusKey.itemName != rogueLock.keyName);
         Vector3Int bsq = rc.CellOf(bonusSquare);
-        rc.Check("Bonus shooting square reachable (arrive walking east) and its line crosses the bat loop",
-            hub.Contains(bsq) && hub.Contains(bsq + Vector3Int.left) && LineCrossesLoop(rc, bsq, bat));
+        HashSet<Vector3Int> route = rc.RouteCells(bat);
+        int covered = rc.ArrowLineCells(bsq, Vector2Int.right, 10, route);
+        rc.Check("Bonus: Ranger square reachable and arrived at walking east (west neighbour reachable)", hub.Contains(bsq) && hub.Contains(bsq + Vector3Int.left));
+        rc.Check("Bonus: arrow line east runs ALONG the bat's route, covering " + covered + " route squares (need 3+)", covered >= 3);
+        rc.Check("Bonus: chest cannot be reached without stepping on the bat's route",
+            hub.Contains(rc.CellOf(bonusChest)) && !rc.ReachAvoiding(hall, false, route).Contains(rc.CellOf(bonusChest)));
+        rc.Check("Bonus: Bonus key island is inside the loop (surrounded by route squares)", IsInsideLoop(rc.CellOf(bonusKey), route));
+        rc.Check("Bat is a Patrol mover with a fairy attack range of 1+", bat.mode == EnemyMover.Mode.Patrol && bat.fairyAttackRange >= 1);
+        EnemyMover impHub = Get<EnemyMover>("Imp_Hub");
+        rc.Check("Imp: wanders (radius 2), only the Paladin defeats it, its wander box covers no 1-wide chokepoint",
+            impHub.mode == EnemyMover.Mode.Wander && impHub.wanderRadius == 2 && !impHub.GetComponent<Monster>().arrowCanDefeat && impHub.GetComponent<Monster>().IsDefeatedByTag("Paladin")
+            && !rc.WanderBoxHitsChokepoint(impHub));
         rc.Check("Bat loop has 4+ points", bat.patrolPoints != null && bat.patrolPoints.Length >= 4);
         return rc;
     }
@@ -429,14 +454,17 @@ public static class TutorialRoomA
             && !level.floor.HasTile(alcove + Vector3Int.down);
     }
 
-    // True if the arrow line (east along the square's row) passes over at least one patrol point square.
-    static bool LineCrossesLoop(TutorialRouteChecker rc, Vector3Int from, EnemyMover bat)
+    // True if the square has route squares on all four sides (left/right/up/down along its row and column).
+    static bool IsInsideLoop(Vector3Int c, HashSet<Vector3Int> route)
     {
-        foreach (Transform p in bat.patrolPoints)
+        bool l = false, r = false, u = false, d = false;
+        foreach (Vector3Int p in route)
         {
-            Vector3Int c = rc.CellOf(p);
-            if (c.y == from.y && c.x > from.x && c.x - from.x <= 10) return true;
+            if (p.y == c.y && p.x < c.x) l = true;
+            if (p.y == c.y && p.x > c.x) r = true;
+            if (p.x == c.x && p.y > c.y) u = true;
+            if (p.x == c.x && p.y < c.y) d = true;
         }
-        return false;
+        return l && r && u && d;
     }
 }

@@ -60,6 +60,15 @@ Unity 6000.5.7f1, URP 2D, grid 1 unit = 1 square, rooms 120×32 (60 per monitor)
 - **All players hear all text audio:** label announcements and dialogue lines play on every output (all four players). `ProximityLabel.onlyRevealingPlayerHears` exists but is off by default.
 - **Enemy contact confirmed:** characters that can eliminate that enemy type defeat it on contact (Paladin vs ground enemies by default, set per enemy); anyone else is sent back to the entrance of the room they last came through.
 
+## Update 4 (user)
+- **All text bold, character spacing 10** (every TMP text in all scenes and prefabs; menu `Pandemonium/Text/Make All Text Bold + Spaced` re-applies it).
+- **Torches: only the fairy lights them, and they stay lit.** No pre-lit torches (replaces "pre-lit torches mark points of interest"; `Torch` forces unlit at start). Demonstrated in the Wizard's corner cell: a torch Fungle can walk up to but can't light, with signs explaining the fairy's Light command.
+
+## Update 5 (user)
+- **Bat:** flies a set grid route (EnemyMover Patrol, patrol points = child Transforms, route drawn square-by-square in the Scene view) that guards the treasure chest; attacks the fairy within `fairyAttackRange` (1 square). Only arrows defeat it; touching it sends players back.
+- **Imp:** not killed by arrows (Paladin only); wanders in a small area (radius 2).
+- **Room A demo:** the Ranger's event square shoots along the bat's route; killing the bat makes the chest safe to reach.
+
 ## Decisions (defaults — say if you want different)
 1. **Key passing:** a player steps onto a teammate's square; whoever carries the key gives it to the one who doesn't.
 2. **Enemy contact:** an enemy touching a player sends that player back to the entrance they last came through (short flash, no lives). The Paladin defeats ground enemies by stepping into them; arrows defeat bats (and imps). Bats can kill the fairy (existing 30 s cooldown).

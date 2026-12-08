@@ -41,9 +41,12 @@ public class Torch : MonoBehaviour
 
     private void Start()
     {
+        // Game rule: only the fairy lights torches, so every torch starts unlit. Once lit it stays lit
+        // (nothing ever puts a torch out).
+        isLit = false;
         ShowSprite();
 
-        // Dark until lit (unless it was set lit in the Inspector).
+        // Dark until the fairy lights it.
         if (torchLight != null)
         {
             torchLight.lightOn = isLit;
